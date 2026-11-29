@@ -23,7 +23,7 @@ Some letters, like b, d, p and q, are often reversed by early writers because th
 
 ## From letters to names and sentences
 
-Once individual letters are steady, a child's own name is usually the most motivating next word to trace. The [Name Tracing Generator](/tools/name-tracing-generator) takes any name and repeats it down the page. For older children ready for whole phrases, the [Sentence Tracing Generator](/tools/sentence-tracing-generator) applies the same dotted guides to sentences and copywork.
+Once individual letters are steady, a child's own name is usually the most motivating next word to trace. The free [name tracing worksheets](/tools/name-tracing-generator) generator takes any name and repeats it down the page. For older children ready for whole phrases, the [Sentence Tracing Generator](/tools/sentence-tracing-generator) applies the same dotted guides to sentences and copywork.
 
 ## Pairing tracing with the right paper
 

@@ -919,7 +919,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
         <section className="bg-white border-t border-slate-200 py-12 px-4">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-4">{config.extraSection.heading}</h2>
-            <p className="text-sm text-slate-600 leading-relaxed">{config.extraSection.body}</p>
+            <p className="text-base text-slate-600 leading-relaxed">{config.extraSection.body}</p>
           </div>
         </section>
       )}

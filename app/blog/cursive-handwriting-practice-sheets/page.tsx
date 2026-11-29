@@ -358,7 +358,7 @@ export default function CursivePracticeSheetsPost() {
           />
 
           {/* H2: Lowercase A to Z */}
-          <h2>Free Cursive Practice Sheets  -  Lowercase Letters A to Z</h2>
+          <h2>Cursive Handwriting Practice Pages: Lowercase Letters A to Z</h2>
           <p>
             Every cursive letter belongs to one of four groups. Understanding the group tells
             you exactly how to approach it. <strong>Work through each group completely before
@@ -590,8 +590,9 @@ export default function CursivePracticeSheetsPost() {
           </p>
           <p>
             HandwritingMaker&apos;s{" "}
-            <Link href="/tools/cursive-practice-sheets">free cursive practice sheet generator</Link>{" "}
-            lets you type any word, sentence, or paragraph and instantly renders it in cursive
+            free{" "}
+            <Link href="/tools/cursive-practice-sheets">cursive practice sheets</Link>{" "}
+            generator lets you type any word, sentence, or paragraph and instantly renders it in cursive
             handwriting style. Download as PNG or PDF and use it as your personal reference sheet.
           </p>
           <p>This is especially useful for:</p>
@@ -685,7 +686,7 @@ export default function CursivePracticeSheetsPost() {
             specific letters you keep getting wrong, your name, your vocabulary list  -
             you need something custom. When you are ready to focus on individual letterforms
             before connecting them into words, the{" "}
-            <Link href="/tools/cursive-alphabet-practice-sheets">cursive alphabet drills</Link>{" "}
+            <Link href="/tools/cursive-alphabet-practice-sheets">cursive alphabet practice sheets</Link>{" "}
             tool generates single-letter practice sheets for every uppercase and lowercase
             cursive letter. If you are just getting started and want to understand the
             underlying stroke shapes before any letter practice, the guide on{" "}

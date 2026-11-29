@@ -215,7 +215,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Primary Writing Paper", href: "/notebook-paper/primary-writing" },
-      { name: "Name Tracing Generator", href: "/tools/name-tracing-generator" },
+      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" },
     ],
     relatedArticles: [
       { name: "How Letter Tracing Helps Children", href: "/blog/how-letter-tracing-helps" },
@@ -269,7 +269,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Tracing Worksheet Generator", href: "/tools/tracing-worksheet-generator" },
-      { name: "Name Tracing Generator", href: "/tools/name-tracing-generator" },
+      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" },
       { name: "Handwriting Practice Generator", href: "/handwriting-practice" },
       { name: "Kindergarten Ruled Paper", href: "/notebook-paper/kindergarten" },
     ],
@@ -676,7 +676,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Tracing Worksheet Generator", href: "/tools/tracing-worksheet-generator" },
-      { name: "Name Tracing Generator", href: "/tools/name-tracing-generator" }
+      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" }
     ],
     relatedArticles: [],
     whoItsForHeading: "Who the Creator Is For",
@@ -702,7 +702,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { bold: "Homeschool parents", desc: "Build custom practice around whatever their child is learning that week, from phonics words to science vocabulary." },
       { bold: "Tutors", desc: "Print targeted sheets for individual students, focusing each session’s worksheet on exactly the words that student needs." },
     ],
-    relatedClosingLineHtml: "For ready-made tracing practice, try the <a href=\"/tools/tracing-worksheet-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Tracing Worksheet Generator</a>, or the <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Generator</a> for personalized name sheets.",
+    relatedClosingLineHtml: "For ready-made tracing practice, try the <a href=\"/tools/tracing-worksheet-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Tracing Worksheet Generator</a>, or the <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Worksheets</a> for personalized name sheets.",
     breadcrumbs: [{ name: "Handwriting Worksheet Creator", href: "/tools/handwriting-worksheet-creator" }]
   },
   // NOTE: "/tools/custom-handwriting-worksheets" was merged into "/tools/printable-handwriting-worksheets"
@@ -740,7 +740,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "Do I need to create an account?", a: "No. The generator is free, runs entirely in your browser, and never asks for a signup. Your text stays on your device." },
     ],
     relatedTools: [
-      { name: "Name Tracing Generator", href: "/tools/name-tracing-generator" },
+      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" },
       { name: "Alphabet Tracing Generator", href: "/tools/alphabet-tracing-generator" }
     ],
     relatedArticles: [],
@@ -762,15 +762,15 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { bold: "Parents", desc: "Reach for it when one letter keeps tripping a child up. Type five lines of that tricky letter or word, print it, and turn a frustrating evening into ten minutes of calm practice." },
       { bold: "Tutors and occupational therapists", desc: "Use tracing sheets to build fine-motor control and steady pencil grip before expecting independent writing." },
     ],
-    relatedClosingLineHtml: "When your writer outgrows single words, try the <a href=\"/tools/sentence-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Sentence Tracing Generator</a>. The <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Generator</a> builds a personalized sheet around any name.",
+    relatedClosingLineHtml: "When your writer outgrows single words, try the <a href=\"/tools/sentence-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Sentence Tracing Generator</a>. The <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Worksheets</a> builds a personalized sheet around any name.",
     breadcrumbs: [{ name: "Tracing Worksheet Generator", href: "/tools/tracing-worksheet-generator" }]
   },
   "/tools/name-tracing-generator": {
-    title: "Free Custom Name Tracing Generator | HandwritingMaker",
-    description: "Generate personalized name tracing worksheets for preschool and kindergarten. Enter any name and print instant tracing sheets for free.",
-    h1: "Free Custom Name Tracing Generator",
-    intro: "A child's own name is usually the first word they care about writing. This generator builds a personalized name tracing worksheet around any first or last name. Type it once, set how many lines you want, and print a dotted-line sheet where every row reads their name. It takes seconds, it's free, and kids will practice a sheet with their own name far longer than a generic alphabet page.",
-    conclusion: "Build child confidence and name familiarity with daily name-tracing practice sheets.",
+    title: "Name Tracing Worksheets: Free Custom Generator | HandwritingMaker",
+    description: "Create free name tracing worksheets in seconds. Type any name and print personalized name printouts for tracing in dotted print or cursive. Free PDF, no signup.",
+    h1: "Free Name Tracing Worksheets",
+    intro: "A child's own name is usually the first word they care about writing. This free name tracing worksheet maker builds a personalized sheet around any first or last name. Type it once, set how many lines you want, and print a dotted-line sheet where every row reads their name. It takes seconds, it's free, and kids will practice a sheet with their own name far longer than a generic alphabet page.",
+    conclusion: "Create name tracing worksheets for every child in a few seconds each, print as many copies as you need, and build name familiarity with a few minutes of tracing a day.",
     lastUpdated: "2026-11-02",
     author: AUTHOR_INFO,
     faqs: [
@@ -778,6 +778,9 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "Can I use nicknames or last names?", a: "Absolutely. The sheet uses exactly the text you type, so nicknames, middle names, and last names all work. Just double-check the spelling before you print a class set." },
       { q: "Should I choose print or cursive?", a: "For preschoolers and kindergarteners, block print is the right starting point. Cursive suits older children who already form print letters with confidence." },
       { q: "Is it really free?", a: "Yes. No signup, no account, no watermark on the PDF. The sheet is generated in your browser and yours to print as many times as you like." },
+      { q: "How do I create name tracing worksheets?", a: "Type the name into the text box, choose the Single Word layout, set how many lines the name should repeat, pick dotted or outline letters in print or cursive, then download the PDF and print it. The whole process takes under a minute per name." },
+      { q: "How do I make name tracing in Microsoft Word?", a: "In Word you need to download and install a dotted tracing font, type the name in it, then set the font size and line spacing by hand for every row. This generator skips those steps: the dotted letters and guidelines are built in, and the sheet downloads as a ready-to-print PDF." },
+      { q: "Can I trace a first and last name together?", a: "Yes. Type the full name with a space between the first and last name and the sheet repeats both. For younger children, it is usually easier to master the first name on its own before adding the last name." },
     ],
     relatedTools: [
       { name: "Tracing Worksheet Generator", href: "/tools/tracing-worksheet-generator" },
@@ -786,6 +789,10 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     relatedArticles: [
       { name: "How Letter Tracing Worksheets Support Development", href: "/blog/how-letter-tracing-helps" }
     ],
+    extraSection: {
+      heading: "Free Name Printouts for Tracing",
+      body: "Every sheet this tool makes is a name printout for tracing: the name you type repeats in dotted letters along handwriting guidelines, row after row, so a child traces it again and again on one page. Because the sheet is built on demand, there is no list of pre-made names to search through and no name that is missing. Print one copy for daily practice, make a set for a whole class at the start of the year, or print a fresh copy whenever the old one is used up.",
+    },
     howItWorksSteps: [
       { title: "Type the name", desc: "Enter any first name, last name, or nickname. The sheet is built around exactly what you type." },
       { title: "Set the repetitions", desc: "Choose the Single Word layout and decide how many dotted lines the name should repeat down the page." },
@@ -805,7 +812,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { bold: "Daycare providers and nannies", desc: "Keep a stack on hand for quiet-time activities that build letter recognition without a screen in sight." },
     ],
     relatedClosingLineHtml: "Pair it with the <a href=\"/tools/alphabet-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Alphabet Tracing Generator</a> for full A–Z practice, or the main <a href=\"/tools/tracing-worksheet-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Tracing Worksheet Generator</a> when the child is ready to trace words beyond their name.",
-    breadcrumbs: [{ name: "Name Tracing Generator", href: "/tools/name-tracing-generator" }]
+    breadcrumbs: [{ name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" }]
   },
   "/tools/sentence-tracing-generator": {
     title: "Printable Sentence Tracing Generator | HandwritingMaker",
@@ -868,7 +875,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Tracing Worksheet Generator", href: "/tools/tracing-worksheet-generator" },
-      { name: "Name Tracing Generator", href: "/tools/name-tracing-generator" }
+      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" }
     ],
     relatedArticles: [],
     howItWorksSteps: [
@@ -889,7 +896,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { bold: "Parents teaching at home", desc: "Get a no-prep alphabet workbook with no hunting for printables and no apps to install. Just print and practice." },
       { bold: "Daycare providers", desc: "Keep printed copies in the art corner, where tracing letters doubles as a quiet activity that builds letter recognition." },
     ],
-    relatedClosingLineHtml: "Once the alphabet feels easy, the <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Generator</a> personalizes practice around each child’s name, and the <a href=\"/tools/tracing-worksheet-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Tracing Worksheet Generator</a> handles any other words you want to add.",
+    relatedClosingLineHtml: "Once the alphabet feels easy, the <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Worksheets</a> personalizes practice around each child’s name, and the <a href=\"/tools/tracing-worksheet-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Tracing Worksheet Generator</a> handles any other words you want to add.",
     breadcrumbs: [{ name: "Alphabet Tracing Generator", href: "/tools/alphabet-tracing-generator" }]
   },
   "/tools/handwriting-paper-generator": {
@@ -954,7 +961,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     relatedTools: [
       { name: "Kindergarten Worksheets", href: "/tools/handwriting-worksheets-kindergarten" },
       { name: "Grade 2 Worksheets", href: "/tools/handwriting-worksheets-grade-2" },
-      { name: "Name Tracing Generator", href: "/tools/name-tracing-generator" }
+      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" }
     ],
     relatedArticles: [],
     howItWorksSteps: [
@@ -1056,14 +1063,14 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { bold: "Kindergarten teachers", desc: "Build letter-of-the-week sheets and fine-motor centers around them, moving kids from dotted tracing to solid guidelines as the year goes on." },
       { bold: "Parents", desc: "Print a few sheets at home to practice name writing before kindergarten starts, or to give a child extra repetitions on whichever letters are giving them trouble." },
     ],
-    relatedClosingLineHtml: "If your child is ready to move past single letters, try the <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Generator</a> for personalized name sheets or the <a href=\"/tools/alphabet-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Alphabet Tracing Generator</a> for full A–Z practice.",
+    relatedClosingLineHtml: "If your child is ready to move past single letters, try the <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Worksheets</a> for personalized name sheets or the <a href=\"/tools/alphabet-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Alphabet Tracing Generator</a> for full A–Z practice.",
     breadcrumbs: [{ name: "Kindergarten Worksheets", href: "/tools/handwriting-worksheets-kindergarten" }]
   },
   "/tools/cursive-practice-sheets": {
-    title: "Free Cursive Practice Sheets Generator | HandwritingMaker",
-    description: "Generate free printable cursive practice sheets and worksheets instantly. Customize slant guidelines, connected script styles, and download a print-ready PDF.",
-    h1: "Free Cursive Practice Sheets Generator",
-    intro: "Cursive fades fast when you stop using it, and it comes back faster than you'd expect with the right practice. This generator turns any word, sentence, or quote into a cursive practice sheet in connected script, with slant guidelines you can adjust to your comfort level. Kids learning cursive for the first time and adults rebuilding it after years of typing both start here.",
+    title: "Cursive Practice Sheets & Writing Worksheets (Free) | HandwritingMaker",
+    description: "Make free cursive practice sheets and cursive writing worksheets from any words or sentences. Dotted trace or solid script, adjustable slant, printable PDF.",
+    h1: "Free Cursive Practice Sheets & Writing Worksheets",
+    intro: "Cursive fades fast when you stop using it, and it comes back faster than you'd expect with the right practice. This generator turns any word, sentence, or quote into cursive writing practice sheets in connected script, with slant guidelines you can adjust to your comfort level. Kids learning cursive for the first time and adults rebuilding it after years of typing both start here.",
     conclusion: "Build a complete set of cursive writing practice sheets, from single-letter drills to full sentences, and print them instantly at home or in the classroom.",
     lastUpdated: "2026-11-02",
     author: AUTHOR_INFO,
@@ -1072,6 +1079,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "Is this suitable for adults relearning cursive?", a: "Absolutely, it's one of the most common uses. Set the line spacing wide, start in dotted trace mode with short familiar words, and move to solid script with longer sentences as the letter connections come back." },
       { q: "What's the difference between dotted trace and solid script?", a: "Dotted trace shows faint letterforms to trace directly over, which rebuilds the path of each stroke. Solid script shows a clean model to copy from, which trains recall and fluency once the paths feel familiar." },
       { q: "Should I learn the cursive alphabet before practicing words?", a: "It helps. If individual letterforms feel shaky, start with the Cursive Alphabet Practice Sheets to drill A–Z in uppercase and lowercase, then come back here for words and sentences." },
+      { q: "Can I make cursive script practice worksheets from my own words?", a: "Yes. That is the main purpose of this tool. Type a spelling list, vocabulary words, a quote, or a short paragraph and every line of the worksheet renders in connected cursive script for tracing or copying." },
     ],
     relatedTools: [
       { name: "Cursive Alphabet Practice Sheets", href: "/tools/cursive-alphabet-practice-sheets" },
@@ -1096,7 +1104,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { title: "One-click PDF download", desc: "A4 or Letter, ready to print, no login required." },
     ],
     extraSection: {
-      heading: "A simple daily practice routine",
+      heading: "A Simple Daily Routine for Cursive Writing Practice Sheets",
       body: "Ten focused minutes a day beats an hour once a week. Pick one sentence or short paragraph and use it all week: trace it in dotted mode for the first two days, then switch to solid script and copy it from the model for the rest of the week. By Friday, the joins that felt awkward on Monday usually flow. Print five copies on Sunday night and the whole week is ready.",
     },
     whoItsFor: [
@@ -1111,7 +1119,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     title: "Free Cursive Alphabet Practice Sheets | HandwritingMaker",
     description: "Generate free printable cursive alphabet practice sheets. Trace or copy all 26 uppercase and lowercase cursive letters, then download a print-ready PDF.",
     h1: "Free Cursive Alphabet Practice Sheets",
-    intro: "Every smooth cursive word is just individual letters joined well. This generator drills the foundation: all 26 letters of the cursive alphabet in uppercase and lowercase, rendered with dotted tracing guides so you can learn each letterform correctly before worrying about words. Adjust the slant, spacing, and letter size to fit the writer, then print.",
+    intro: "Every smooth cursive word is just individual letters joined well. These cursive alphabet practice sheets drill the foundation: all 26 letters of the cursive alphabet in uppercase and lowercase, rendered with dotted tracing guides so you can learn each letterform correctly before worrying about words. Adjust the slant, spacing, and letter size to fit the writer, then print.",
     conclusion: "Master cursive letter formation one letter at a time, then move on to full cursive practice sheets once the alphabet feels natural.",
     lastUpdated: "2026-11-02",
     author: AUTHOR_INFO,
@@ -1143,7 +1151,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { title: "Free PDF export", desc: "Prints sharp on A4 or Letter with no account needed." },
     ],
     extraSection: {
-      heading: "How to practice the cursive alphabet",
+      heading: "How to Use Cursive Alphabet Practice Sheets",
       body: "Don’t march from A to Z in order. Group letters by shape instead. Practice the small-loop letters (e, l, h) together, then the tall downstroke letters (f, j, g), then the capitals, which follow their own logic. Most cursive letters are built from three basic moves: an upward entry stroke, a connecting loop, and a downward exit stroke. Spend a few minutes on those moves alone before tackling full letters, and the alphabet gets noticeably easier. Once each letter feels steady on its own, practice the joins: write letter pairs like “th”, “er”, and “ou” to train the connections. That’s the bridge to real cursive writing.",
     },
     whoItsFor: [
@@ -1427,7 +1435,7 @@ Reduce the help gradually. When a child traces a letter smoothly and starts from
 - **The grip looks painful.** See our guide to [pencil grip for kids](/blog/pencil-grip-for-kids-stages-and-fixes).
 
 ### Making your own sheets
-You can generate tracing sheets for any letters, words or names with the free generators on this site. The [Alphabet Tracing Generator](/tools/alphabet-tracing-generator) covers A to Z, the [Name Tracing Generator](/tools/name-tracing-generator) makes a sheet from a child's name, and the [Tracing Worksheet Generator](/tools/tracing-worksheet-generator) works with any custom word or sentence. For the first steps with a name, see [how to teach a child to write their name](/blog/how-to-teach-a-child-to-write-their-name).
+You can generate tracing sheets for any letters, words or names with the free generators on this site. The [Alphabet Tracing Generator](/tools/alphabet-tracing-generator) covers A to Z, the [name tracing worksheet generator](/tools/name-tracing-generator) makes a sheet from a child's name, and the [Tracing Worksheet Generator](/tools/tracing-worksheet-generator) works with any custom word or sentence. For the first steps with a name, see [how to teach a child to write their name](/blog/how-to-teach-a-child-to-write-their-name).
     `,
     relatedArticles: [
       { name: "How to Teach a Child to Write Their Name", href: "/blog/how-to-teach-a-child-to-write-their-name" },
@@ -1444,7 +1452,7 @@ You can generate tracing sheets for any letters, words or names with the free ge
     h1: "How to Teach a Child to Write Their Name",
     category: "tracing",
     lastUpdated: "2026-11-20",
-    relatedTool: { name: "Name Tracing Generator", href: "/tools/name-tracing-generator" },
+    relatedTool: { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" },
     contentMarkdown: `
 A child's name is usually the first word they learn to write, and for good reason. It is short, it belongs to them, and seeing it on paper feels like a small victory. Parents and preschool teachers often ask when to start and what order to follow. This guide gives a practical sequence you can use at home, with a sample two-week plan at the end.
 
@@ -1482,7 +1490,7 @@ Do not hand a child the whole name on day one. Pick the first letter and work on
 A dotted letter with a starting dot is a big help here. The dot tells the child where the pencil begins, and following the dots builds the correct stroke order from the start. Wrong stroke habits are hard to undo later, so it is worth getting the direction right now.
 
 ### Step 4: Trace the whole name
-Once the first letter feels comfortable, add the other letters one at a time, then trace the full name. A sheet with the name repeated several times is ideal. You can make one in a few seconds with the free [Name Tracing Generator](/tools/name-tracing-generator): type the name, choose dotted letters and print.
+Once the first letter feels comfortable, add the other letters one at a time, then trace the full name. A sheet with the name repeated several times is ideal. You can make one in a few seconds with the free [name tracing worksheets](/tools/name-tracing-generator) generator: type the name, choose dotted letters and print.
 
 For very young writers, the [kindergarten handwriting worksheets](/tools/handwriting-worksheets-kindergarten) use extra-large lines, which gives small hands more room.
 
@@ -1738,7 +1746,7 @@ Do not hover and correct every few seconds. A gentle reminder at the start of a 
 A good grip is easier with good posture. The child should sit with feet flat on the floor, back supported, and the table at about elbow height. The non-writing hand should hold the paper steady. For a right-handed child, tilt the paper slightly so the top edge points a little to the left. For a left-handed child, tilt it the other way, with the top edge pointing a little to the right. More on that in our guide to [left-handed handwriting tips](/blog/left-handed-handwriting-tips).
 
 ### Use tracing to practice control
-Tracing sheets give the hand a clear task without the pressure of forming letters from scratch. Start with large shapes and lines, then move to letters and names. The free [Tracing Worksheet Generator](/tools/tracing-worksheet-generator) and [Name Tracing Generator](/tools/name-tracing-generator) make sheets in seconds. Our guide to [teaching a child to write their name](/blog/how-to-teach-a-child-to-write-their-name) shows how to build up step by step.
+Tracing sheets give the hand a clear task without the pressure of forming letters from scratch. Start with large shapes and lines, then move to letters and names. The free [Tracing Worksheet Generator](/tools/tracing-worksheet-generator) and [name tracing worksheets](/tools/name-tracing-generator) generator make sheets in seconds. Our guide to [teaching a child to write their name](/blog/how-to-teach-a-child-to-write-their-name) shows how to build up step by step.
 
 ### When to get help
 Talk to a teacher, doctor or occupational therapist if:
