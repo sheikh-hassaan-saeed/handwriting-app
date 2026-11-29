@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${config.breadcrumbs[0]?.href || PATH}` },
 };
 
-const article = `## Choosing a paper template
+const article = `## Choosing which lined paper to print
 
 The generator above starts on wide ruled and switches to any other template from the Paper Template menu. Each template has its own default spacing, and every default can be changed with the sliders. These are the defaults on A4 (US Letter is within a fraction of a millimetre):
 
@@ -27,6 +27,13 @@ The generator above starts on wide ruled and switches to any other template from
 
 The menu also holds three templates without their own pages: a Cornell layout (see the [Cornell notes generator](/cornell-notes)), music manuscript, and an engineering grid with a green tint.
 
+## How to download lined paper as a PDF
+
+1. Choose a template from the Paper Template menu, for example wide ruled or college ruled.
+2. Pick A4, US Letter or Legal, and portrait or landscape.
+3. Adjust the line spacing, margin and colours if the defaults are not what you need.
+4. Set the number of pages, then download the PDF. Every page in the file uses the same ruling, so one download gives you a stack of lined sheets ready to print.
+
 ## What you can change
 
 - **Paper size and direction:** A4, US Letter or Legal, in portrait or landscape.
@@ -39,6 +46,10 @@ The menu also holds three templates without their own pages: a Cornell layout (s
 ## A practical example
 
 Say a ten-year-old is moving from wide to college ruled and keeps running letters into each other. Open wide ruled, drag the spacing down from 33 px to about 30 px, and print a page. The in-between size is something you cannot buy in a shop. Once that feels comfortable, switch to the college ruled template. The article on [wide ruled vs college ruled](/blog/wide-ruled-vs-college-ruled) helps decide where to start.
+
+## Lined paper for school, work and practice
+
+Wide ruled lined paper suits younger children and anyone with larger handwriting. College ruled fits more lines on a page for notes, essays and journals. Primary and kindergarten lines add a dashed midline so early writers can learn letter height, and the [handwriting paper generator](/tools/handwriting-paper-generator) offers the same three-line guides with more control over the spacing. For lecture notes with a cue column and summary box, use the [Cornell notes template](/cornell-notes) instead of plain lined paper.
 
 ## Printing at the right size
 

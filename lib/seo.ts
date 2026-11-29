@@ -53,7 +53,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "How do I create handwriting worksheets online?", a: "Type the names, words, or sentences you want to practice into the text box, choose a layout (single word, two words, sentence repeat, or free writing), pick print or cursive style and guideline type, then click 'Download PDF'. The finished worksheet is ready to print immediately, with no account or software install needed." },
     ],
     relatedTools: [
-      { name: "Notebook Paper Creator", href: "/notebook-paper" },
+      { name: "Printable Lined Paper", href: "/notebook-paper" },
       { name: "Cornell Notes Maker", href: "/cornell-notes" },
       { name: "Letter Tracing Worksheets", href: "/letter-tracing" },
     ],
@@ -66,16 +66,20 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
 
   // NOTEBOOK PAPER
   "/notebook-paper": {
-    title: "Free Printable Notebook Paper Generator | HandwritingMaker",
-    description: "Design custom lined notebook paper. Configure line spacing, margin sizes, colors, and headers. Download A4 or Letter PDFs.",
-    h1: "Printable Notebook Paper Generator",
-    intro: "Need standard ruled sheets or specific grid templates? This free online notebook paper maker allows you to design and print custom lined, graph, primary guidelines, dot grid, engineering, and music manuscript sheets. Choose your colors, adjust line spacing, configure header borders, and export as multipage PDF files.",
-    conclusion: "Stop searching for retail refills. Design your own custom notebook sheets, legal pads, or engineering grids and print them at home.",
-    lastUpdated: "2026-06-26",
+    title: "Lined Paper Printable (Free PDF): Notebook Paper Generator | HandwritingMaker",
+    description: "Free printable lined paper: wide ruled, college ruled, primary, graph and dot grid. Set the line spacing and margin, then download lined sheets as a PDF. No signup.",
+    h1: "Free Printable Lined Paper",
+    intro: "Print lined sheets of paper at home in a few seconds. Pick wide ruled, college ruled, primary writing lines, graph, dot grid or another template, adjust the line spacing, margin and colours if you want to, and download your printable lined paper as a free PDF in A4, US Letter or Legal size.",
+    conclusion: "Print lined paper whenever you run out: one sheet as a PNG, or a stack of numbered pages in one PDF, with the exact ruling you need and no watermark.",
+    lastUpdated: "2026-11-29",
     author: AUTHOR_INFO,
     faqs: [
       { q: "How do I print notebook paper to scale?", a: "Select either A4 or Letter size in the generator to match your printer paper. When printing the downloaded PDF, make sure to set the scale to '100%' or 'Actual Size' in the printer dialog to prevent guidelines from shifting." },
       { q: "Is there a charge to generate these printable templates?", a: "No, all templates generated on HandwritingMaker are 100% free for educational, personal, and commercial classrooms, with no watermark, branding, or email signups required." },
+      { q: "Can I download printable lined paper as a PDF?", a: "Yes. Set the number of pages and download them as one PDF, with optional page numbers, or save a single page as a PNG image. Both are free." },
+      { q: "What line spacing does standard lined paper use?", a: "Wide ruled paper is spaced at about 8.7 mm (11/32 inch) and college ruled at about 7.1 mm (9/32 inch). Both are available as templates here, and the spacing slider lets you print anything in between, wider or narrower." },
+      { q: "Can I print lined paper without the red margin line?", a: "Yes. Drag the margin offset slider to 0 and the vertical margin line disappears, leaving only the horizontal lines. You can also change the margin to any colour." },
+      { q: "What paper sizes can I print?", a: "A4, US Letter and US Legal, in portrait or landscape. Choose the size that matches the paper in your printer, then print at 100% or Actual size." },
     ],
     relatedTools: [
       { name: "Wide Ruled Preset", href: "/notebook-paper/wide-ruled" },
@@ -303,7 +307,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     relatedTools: [
       { name: "Calligraphy Practice Maker", href: "/calligraphy" },
       { name: "Letter Tracing Worksheets", href: "/letter-tracing" },
-      { name: "Lined Notebook Paper", href: "/notebook-paper" },
+      { name: "Printable Lined Paper", href: "/notebook-paper" },
     ],
     relatedArticles: [
       { name: "How to Improve Handwriting Guide", href: "/blog/how-to-improve-handwriting-as-an-adult" },
@@ -576,7 +580,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "What lines are on the journal template?", a: "The page has 28 evenly spaced ruled lines, a title area and a date line at the top." },
     ],
     relatedTools: [
-      { name: "Notebook Paper Generator", href: "/notebook-paper" },
+      { name: "Printable Lined Paper", href: "/notebook-paper" },
       { name: "Wide Ruled Paper", href: "/notebook-paper/wide-ruled" },
     ],
     relatedArticles: [],
@@ -617,7 +621,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     relatedTools: [
       { name: "Handwriting Practice Hub", href: "/handwriting-practice" },
       { name: "Printable Worksheets Directory", href: "/tools/printable-handwriting-worksheets" },
-      { name: "Notebook Paper Generator", href: "/notebook-paper" }
+      { name: "Printable Lined Paper", href: "/notebook-paper" }
     ],
     relatedArticles: [
       { name: "Handwriting line height by age", href: "/blog/handwriting-line-height-guide-by-age" },
@@ -926,8 +930,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "How is this different from a worksheet generator?", a: "This tool makes blank lined paper with no text on it, and the writer supplies the words. Worksheet generators like the Handwriting Worksheet Creator fill the lines with your spelling lists or sentences for structured practice." },
     ],
     relatedTools: [
-      { name: "Notebook Paper Generator", href: "/notebook-paper" },
-      { name: "Notebook Paper", href: "/notebook-paper" }
+      { name: "Printable Lined Paper", href: "/notebook-paper" }
     ],
     relatedArticles: [],
     whoItsForHeading: "Who This Paper Is For",
@@ -1203,7 +1206,7 @@ export const BLOG_ARTICLES: Record<string, BlogArticle> = {
     h1: "Wide Ruled vs College Ruled Paper Spacing",
     category: "notebook",
     lastUpdated: "2026-06-26",
-    relatedTool: { name: "Notebook Paper Generator", href: "/notebook-paper" },
+    relatedTool: { name: "Printable Lined Paper", href: "/notebook-paper" },
     contentMarkdown: `
 ### Key Line Spacing Metric Differences
 Understanding lined paper standards helps you choose the right notebook. Wide ruled paper is spaced at 11/32 in (8.7mm), whereas College ruled paper uses a narrower 9/32 in (7.1mm) gap.
@@ -1248,7 +1251,7 @@ Standard wide and college ruling are just two fixed presets. If a student needs 
     h1: "How to Print Lined Notebook Paper at Home",
     category: "notebook",
     lastUpdated: "2026-11-20",
-    relatedTool: { name: "Notebook Paper Generator", href: "/notebook-paper" },
+    relatedTool: { name: "Printable Lined Paper", href: "/notebook-paper" },
     contentMarkdown: `
 Print a page of notebook paper and lay a ruler on it. If the lines sit closer together than you expected, the printer shrank the page. This happens on a lot of home printers, and the cause is almost always one setting in the print dialog. This guide shows where that setting is in the programs most people use, how to confirm the result with a ruler, and what to do when something still looks off.
 

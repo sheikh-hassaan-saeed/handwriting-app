@@ -1029,7 +1029,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
             <div className="space-y-3">
               <span className="text-xs font-bold text-slate-800 uppercase tracking-wider block">Ruled Papers</span>
               <nav className="flex flex-col gap-2 text-xxs font-medium" aria-label="Ruled papers footer navigation">
-                <Link href="/notebook-paper" className="hover:text-indigo-600 transition-colors">Lined Notebook PaperHub</Link>
+                <Link href="/notebook-paper" className="hover:text-indigo-600 transition-colors">Printable Lined Paper</Link>
                 <Link href="/cornell-notes" className="hover:text-indigo-600 transition-colors">Cornell Notes Maker</Link>
                 <Link href="/tools/handwriting-paper-generator" className="hover:text-indigo-600 transition-colors">Handwriting Paper Creator</Link>
               </nav>
