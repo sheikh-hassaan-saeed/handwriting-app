@@ -23,7 +23,22 @@ The sheet has four zones. A header band about 29 mm tall holds a title, a subjec
 - **Line spacing:** from 18 px to 50 px, starting at 28 px (about 7.4 mm). Lower numbers give more lines; higher numbers suit larger handwriting.
 - **Layout:** standard lined, dotted grid, graph grid, lined with cursive-style labels, or blank.
 - **Header text:** change the title, subject and date text, or leave the placeholders to fill in by hand.
-- **Paper:** A4 or US Letter, saved as a PDF.
+- **Paper:** A4 or US Letter, saved as a PDF or a PNG image.
+
+## Cornell notes template for Google Docs or Word
+
+If you take notes on a computer, you can build the same layout as a table:
+
+1. Open a new document and set the page margins to about 1.5 cm (0.6 in).
+2. Insert a table with **2 columns and 2 rows**.
+3. Drag the middle border so the left column (cues) is about 30% of the width and the right column (notes) is about 70%.
+4. Drag the bottom of the first row down until the table fills most of the page.
+5. Select both cells in the second row and merge them into one cell. That is the summary box.
+6. Type the headings "Cues", "Notes" and "Summary", and put the title and date above the table.
+
+In **Google Docs**, use Insert > Table, then right-click the bottom row and choose Merge cells. In **Microsoft Word**, use Insert > Table, then Layout > Merge Cells. Save the file as your own template and make a copy for each lecture.
+
+If you write by hand, the generator above is quicker: the proportions are already set, and the PDF prints ready to use.
 
 ## Which layout to choose
 

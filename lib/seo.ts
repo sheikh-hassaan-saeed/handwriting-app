@@ -54,7 +54,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Printable Lined Paper", href: "/notebook-paper" },
-      { name: "Cornell Notes Maker", href: "/cornell-notes" },
+      { name: "Cornell Notes Template", href: "/cornell-notes" },
       { name: "Letter Tracing Worksheets", href: "/letter-tracing" },
     ],
     relatedArticles: [
@@ -84,7 +84,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     relatedTools: [
       { name: "Wide Ruled Preset", href: "/notebook-paper/wide-ruled" },
       { name: "College Ruled Preset", href: "/notebook-paper/college-ruled" },
-      { name: "Cornell Notes Generator", href: "/cornell-notes" },
+      { name: "Cornell Notes Template", href: "/cornell-notes" },
     ],
     relatedArticles: [
       { name: "Wide Ruled vs College Ruled Paper", href: "/blog/wide-ruled-vs-college-ruled" },
@@ -156,7 +156,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Dot Grid Paper", href: "/notebook-paper/dot-grid" },
-      { name: "Cornell Notes Generator", href: "/cornell-notes" },
+      { name: "Cornell Notes Template", href: "/cornell-notes" },
     ],
     relatedArticles: [],
     breadcrumbs: [
@@ -232,16 +232,19 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
 
   // CORNELL NOTES
   "/cornell-notes": {
-    title: "Free Cornell Notes Generator - Custom PDF Printable Templates",
-    description: "Generate free custom Cornell notes templates instantly. Adjust cue columns, summary box heights, titles, subjects, dates. Choose lined, dotted, grid layouts.",
-    h1: "Free Cornell Notes Generator",
-    intro: "Active recall study notes are best created with the Cornell notes method. This free Cornell sheet maker lets you design custom note pages with adjustable left-hand cue columns, bottom summary boxes, titles, subjects, and dates. Choose lined note rules, dot grid layouts, or cursive label guidelines.",
-    conclusion: "Start studying smarter. Export custom Cornell pages as high-res PDFs and print exactly what you need.",
-    lastUpdated: "2026-06-26",
+    title: "Cornell Notes Template: Free Printable PDF Maker | HandwritingMaker",
+    description: "Free Cornell notes template you can customize and print: set the cue column, summary box, title and date, pick lined, dotted or graph layout. PDF or PNG download.",
+    h1: "Free Cornell Notes Template",
+    intro: "A Cornell note taking template splits each page into a cue column, a notes area and a summary box, which turns ordinary notes into a ready-made revision sheet. Customize the template below, adjust the column and box sizes, add a title, subject and date, and download a printable Cornell notes template as a PDF or PNG.",
+    conclusion: "Print one Cornell notes template per lesson or lecture, and use the cue column and summary box to review. Change the sizes any time and download a fresh copy, free.",
+    lastUpdated: "2026-11-29",
     author: AUTHOR_INFO,
     faqs: [
       { q: "What are the three sections of a Cornell notes page?", a: "The page is divided into: 1. The Notes column (right side) for key details; 2. The Cue column (left side) for questions and keywords; and 3. The Summary section (bottom) for collating the core takeaways." },
       { q: "How do I use a Cornell notes template effectively?", a: "Record lecture notes in the right-hand column during class. Right after class, review your notes and write down key concepts or questions in the left cue column. Finally, write a 3-4 sentence summary of the page at the bottom to consolidate memory." },
+      { q: "Is there a Cornell notes template in Google Docs?", a: "Google Docs does not include a dedicated Cornell notes template in its template gallery, so most people build one with a table. The steps are on this page. If you plan to write by hand, downloading the printable PDF here is quicker." },
+      { q: "How do I make a Cornell notes template in Word?", a: "Insert a table with two columns and two rows, make the left column about a third of the page width, stretch the top row to fill most of the page, and merge the bottom row into one cell for the summary. Full steps are on this page." },
+      { q: "Is this Cornell notes template free to print?", a: "Yes. There is no signup and no watermark. Download the PDF or PNG and print as many copies as you need for school, university or meetings." },
     ],
     relatedTools: [
       { name: "Study Planner & Pomodoro", href: "/printables/study-planner" },
@@ -518,7 +521,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Study Planner", href: "/printables/study-planner" },
-      { name: "Cornell Notes Generator", href: "/cornell-notes" },
+      { name: "Cornell Notes Template", href: "/cornell-notes" },
     ],
     relatedArticles: [],
     breadcrumbs: [
@@ -538,7 +541,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "How do Pomodoro trackers work on the sheet?", a: "There are 16 focus circles representing 25-minute intervals. Fill or color a circle for each study block completed." },
     ],
     relatedTools: [
-      { name: "Cornell Notes Generator", href: "/cornell-notes" },
+      { name: "Cornell Notes Template", href: "/cornell-notes" },
       { name: "Assignment Tracker", href: "/printables/assignment" },
     ],
     relatedArticles: [],
@@ -1329,7 +1332,7 @@ If you are not sure whether wide or college ruled suits you, read about the [dif
     h1: "What Are Cornell Notes?",
     category: "cornell",
     lastUpdated: "2026-11-20",
-    relatedTool: { name: "Cornell Notes Generator", href: "/cornell-notes" },
+    relatedTool: { name: "Cornell Notes Template", href: "/cornell-notes" },
     contentMarkdown: `
 Cornell notes are a way of laying out a page so that taking notes and studying from them become one process. You divide the page into three areas, write your notes in the largest one, and use the other two to turn those notes into questions and a short summary. Done properly, you end up with a page you can quiz yourself from, not just a record of what was said.
 
@@ -1384,7 +1387,7 @@ Notice that the cues are questions, not labels. A cue that says "Light reactions
 - **Typed notes.** You can rebuild the layout in a document with a two-column table, but a printed page makes it easier to cover the notes and recite.
 
 ### Printing your own pages
-The [Cornell Notes Generator](/cornell-notes) makes a page in A4, Letter or Legal size, with lined, dotted, graph, cursive-label or blank layouts. You can set a title, subject and date at the top, and adjust the cue and summary sizes described above. Download it as a PDF or PNG. To keep the lines at their true size on paper, follow the settings in our guide to [printing notebook paper at actual size](/blog/how-to-print-notebook-paper).
+The free [Cornell notes template](/cornell-notes) maker creates a page in A4 or US Letter size, with lined, dotted, graph, cursive-label or blank layouts. You can set a title, subject and date at the top, and adjust the cue and summary sizes described above. Download it as a PDF or PNG. To keep the lines at their true size on paper, follow the settings in our guide to [printing notebook paper at actual size](/blog/how-to-print-notebook-paper).
     `,
     relatedArticles: [
       { name: "How to Print Lined Notebook Paper at Home (Actual Size)", href: "/blog/how-to-print-notebook-paper" },
