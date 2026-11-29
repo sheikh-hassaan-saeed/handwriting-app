@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandIcon from "@/components/BrandIcon";
+import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import Image from "next/image";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -121,7 +123,7 @@ function ArticleImage({ src, prompt, alt, caption, index }: ArticleImageProps) {
           aria-label={alt}
           role="img"
         >
-          <span className="text-3xl mb-3">🖼️</span>
+          <BrandIcon name="image" size={32} className="text-brand mb-3" />
           <p className="text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-2">
             Image {index}
           </p>
@@ -217,10 +219,8 @@ export default function CursivePracticeSheetsPost() {
 
       <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <Link href="/" className="text-xl font-bold text-indigo-600 tracking-tight">
-            HandwritingMaker
-          </Link>
-          <nav className="flex items-center gap-6 text-sm font-medium">
+          <BrandLogo />
+          <nav className="hidden sm:flex items-center gap-6 text-sm font-medium">
             <Link href="/blog" className="text-gray-600 hover:text-indigo-600 transition-colors">
               Blog
             </Link>

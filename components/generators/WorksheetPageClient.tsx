@@ -10,6 +10,8 @@ import {
 } from "@/lib/worksheetRender";
 import FaqAccordion from "@/components/FaqAccordion";
 import SearchForm from "@/components/SearchForm";
+import BrandLogo from "@/components/BrandLogo";
+import BrandIcon, { BrandIconTile } from "@/components/BrandIcon";
 
 interface WorksheetPageClientProps {
   config: {
@@ -438,10 +440,8 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
       {/* Header */}
       <header className="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-xs">
         <div className="max-w-7xl mx-auto px-4 py-3.5 flex items-center justify-between">
-          <Link href="/" className="text-xl font-extrabold text-indigo-600 tracking-tight flex items-center gap-1.5">
-            <span className="text-2xl">✏️</span> HandwritingMaker
-          </Link>
-          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <BrandLogo />
+          <nav className="hidden xl:flex items-center gap-6 text-sm font-medium text-slate-600">
             <Link href="/" className="text-indigo-600 font-semibold underline underline-offset-4">Worksheet Maker</Link>
             <Link href="/notebook-paper" className="hover:text-indigo-600 transition-colors">Notebook Paper</Link>
             <Link href="/cornell-notes" className="hover:text-indigo-600 transition-colors">Cornell Notes</Link>
@@ -450,9 +450,9 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
             <Link href="/signature-generator" className="hover:text-indigo-600 transition-colors">Signature</Link>
             <Link href="/printables" className="hover:text-indigo-600 transition-colors">Templates</Link>
             <Link href="/blog" className="hover:text-indigo-600 transition-colors">Guides</Link>
-            <Link href="/search" aria-label="Search the site" className="hover:text-indigo-600 transition-colors"><span aria-hidden="true">&#128269;</span></Link>
+            <Link href="/search" aria-label="Search the site" className="hover:text-indigo-600 transition-colors"><BrandIcon name="search" size={18} /></Link>
           </nav>
-          <SearchForm className="md:hidden" />
+          <SearchForm className="xl:hidden" />
           <Link
             href="/contact"
             className="hidden sm:inline-block text-xs bg-indigo-50 hover:bg-indigo-100 text-indigo-600 px-4 py-2 rounded-full font-bold transition-all"
@@ -480,13 +480,13 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
               onClick={handleGenerateClick}
               className="px-8 py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl shadow-md transition-all text-sm sm:text-base flex items-center gap-2"
             >
-              ✍️ Open Creator Workspace
+              <BrandIcon name="pen" size={20} /> Open Creator Workspace
             </button>
             <button
               onClick={handleLoadExample}
-              className="px-8 py-3.5 bg-slate-900/40 hover:bg-white/5 border border-white/20 text-white font-semibold rounded-xl transition-all text-sm sm:text-base"
+              className="px-8 py-3.5 bg-slate-900/40 hover:bg-white/5 border border-white/20 text-white font-semibold rounded-xl transition-all text-sm sm:text-base flex items-center gap-2"
             >
-              💡 Load Cursive Preset
+              <BrandIcon name="idea" size={20} /> Load Cursive Preset
             </button>
           </div>
         </div>
@@ -498,7 +498,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
         {/* Workspace Status Bar */}
         <div className="bg-white border border-slate-200 rounded-2xl p-4 mb-6 shadow-xs flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <span className="text-lg">⚙️</span>
+            <BrandIconTile name="sliders" className="w-9 h-9" />
             <div>
               <h2 className="text-sm font-bold text-slate-800">Workspace Dashboard</h2>
               <p className="text-xxs text-slate-400">Configure margins, spacing ratios, and styles below.</p>
@@ -516,9 +516,9 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
             </div>
             <button
               onClick={handleResetSettings}
-              className="text-xxs text-rose-500 hover:text-rose-600 border border-rose-150 hover:bg-rose-50 px-2.5 py-1.5 rounded-lg font-bold transition-all"
+              className="text-xxs text-rose-500 hover:text-rose-600 border border-rose-150 hover:bg-rose-50 px-2.5 py-1.5 rounded-lg font-bold transition-all inline-flex items-center gap-1"
             >
-              ↺ Reset Settings
+              <BrandIcon name="reset" size={14} /> Reset Settings
             </button>
           </div>
         </div>
@@ -534,13 +534,14 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
                 <button
                   key={tab}
                   onClick={() => setActiveTab(tab)}
-                  className={`flex-1 py-3.5 text-xs font-bold capitalize transition-all border-b-2 text-center ${
+                  className={`flex-1 py-3.5 text-xs font-bold capitalize transition-all border-b-2 text-center inline-flex items-center justify-center gap-1.5 ${
                     activeTab === tab
                       ? "border-indigo-600 bg-white text-indigo-600"
                       : "border-transparent text-slate-500 hover:text-slate-700"
                   }`}
                 >
-                  {tab === "content" ? "✍️ Text" : tab === "style" ? "🎨 Style" : "📄 Page"}
+                  <BrandIcon name={tab === "content" ? "text" : tab === "style" ? "palette" : "page"} size={16} />
+                  {tab === "content" ? "Text" : tab === "style" ? "Style" : "Page"}
                 </button>
               ))}
             </div>
@@ -584,7 +585,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
                             <span className="block">{l.label}</span>
                             <span className="block text-xxs text-slate-400 font-normal mt-0.5">{l.desc}</span>
                           </div>
-                          {layout === l.value && <span className="text-indigo-600">✓</span>}
+                          {layout === l.value && <BrandIcon name="check" size={16} className="text-indigo-600" />}
                         </button>
                       ))}
                     </div>
@@ -720,7 +721,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
                           }`}
                         >
                           <span>{g.label}</span>
-                          {guideline === g.value && <span className="text-indigo-600">✓</span>}
+                          {guideline === g.value && <BrandIcon name="check" size={16} className="text-indigo-600" />}
                         </button>
                       ))}
                     </div>
@@ -797,7 +798,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
                   </>
                 ) : (
                   <>
-                    <span>↓ Download Multipage PDF</span>
+                    <BrandIcon name="page" size={16} /><span>Download Multipage PDF</span>
                   </>
                 )}
               </button>
@@ -807,7 +808,8 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
                 disabled={isPngDownloading}
                 className="w-full py-3 px-4 rounded-xl bg-white border border-slate-200 text-slate-700 font-bold text-xs hover:bg-slate-50 hover:border-slate-300 transition-all flex items-center justify-center gap-1.5 disabled:opacity-50"
               >
-                <span>📷 Download Page {currentPage} as PNG</span>
+                <BrandIcon name="image" size={16} />
+                <span>Download Page {currentPage} as PNG</span>
               </button>
             </div>
 
@@ -905,7 +907,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
               { title: "Line spacing & ratio sliders", desc: "Adjust layout heights and font-scale ratios dynamically to get the perfect fit." },
             ]).map((feature, i) => (
               <div key={i} className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-2">
-                <span className="text-indigo-600 font-bold">✓</span>
+                <BrandIconTile name="check" size={18} className="w-8 h-8" />
                 <h4 className="text-sm font-bold text-slate-800">{feature.title}</h4>
                 <p className="text-xs text-slate-500 leading-relaxed">{feature.desc}</p>
               </div>
@@ -938,9 +940,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
               { bold: "For Students & Active Recall", desc: "Integrate custom handwriting sheets with active recall study systems to boost memory retention during exam revisions." },
             ]).map((item, i) => (
               <div key={i} className="flex gap-4">
-                <div className="w-10 h-10 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-base flex-shrink-0">
-                  {["🏫", "🏡", "✍️", "🧠"][i % 4]}
-                </div>
+                <BrandIconTile name={(["school", "home", "pen", "learner"] as const)[i % 4]} className="w-10 h-10 flex-shrink-0" />
                 <div className="space-y-1.5">
                   <h4 className="font-bold text-slate-800 text-sm">{item.bold}</h4>
                   <p className="text-xs text-slate-500 leading-relaxed" dangerouslySetInnerHTML={{ __html: item.desc }} />
@@ -1011,7 +1011,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
       <footer className="border-t border-slate-200 bg-white">
         <div className="max-w-7xl mx-auto px-4 py-12 flex flex-col md:flex-row items-start justify-between gap-8 text-sm text-slate-500">
           <div className="space-y-2 max-w-xs">
-            <span className="font-extrabold text-indigo-600 text-lg block">✏️ HandwritingMaker</span>
+            <BrandLogo size="footer" />
             <p className="text-xxs text-slate-400 leading-normal">
               Free browser-based generators for handwriting worksheets, tracing sheets, lined paper, Cornell notes, calligraphy guides, and typed signatures.
             </p>

@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import BrandIcon from "@/components/BrandIcon";
 import { FONTS, PAPERS, INKS } from "@/lib/handwritingStyles";
 import type { FontStyle, PaperStyle, InkColor } from "@/lib/handwritingStyles";
 
@@ -177,10 +178,10 @@ export default function Controls({
       <div className="flex flex-col gap-2 pt-2">
         <button
           onClick={onRegenerate}
-          className="w-full py-2.5 px-4 rounded-lg border-2 border-indigo-500 text-indigo-600 font-semibold text-sm hover:bg-indigo-50 transition-colors"
+          className="w-full py-2.5 px-4 rounded-lg border-2 border-indigo-500 text-indigo-600 font-semibold text-sm hover:bg-indigo-50 transition-colors inline-flex items-center justify-center gap-2"
           aria-label="Regenerate handwriting with new randomization"
         >
-          ↺ Regenerate
+          <BrandIcon name="reset" size={16} /> Regenerate
         </button>
         <button
           onClick={onDownloadPNG}

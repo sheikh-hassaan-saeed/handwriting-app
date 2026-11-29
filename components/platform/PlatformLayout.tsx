@@ -1,11 +1,13 @@
 import React from "react";
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 import { SEOPageConfig } from "@/lib/seo";
 import SEOComponent from "./SEOComponent";
 import Breadcrumbs from "./Breadcrumbs";
 import FaqAccordion from "../FaqAccordion";
 import { renderMarkdown } from "@/lib/markdown";
 import SearchForm from "../SearchForm";
+import BrandIcon, { BrandIconTile } from "../BrandIcon";
 
 interface PlatformLayoutProps {
   path: string;
@@ -32,10 +34,8 @@ export default function PlatformLayout({
       {/* Nav Header */}
       <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <Link href="/" className="text-xl font-bold text-indigo-600 tracking-tight">
-            HandwritingMaker
-          </Link>
-          <nav className="hidden md:flex items-center gap-5 text-sm font-medium">
+          <BrandLogo />
+          <nav className="hidden xl:flex items-center gap-5 text-sm font-medium">
             <Link href="/" className="text-gray-500 hover:text-indigo-600">Handwriting</Link>
             <Link href="/notebook-paper" className="text-gray-500 hover:text-indigo-600">Notebook Paper</Link>
             <Link href="/cornell-notes" className="text-gray-500 hover:text-indigo-600">Cornell Notes</Link>
@@ -44,13 +44,13 @@ export default function PlatformLayout({
             <Link href="/signature-generator" className="text-gray-500 hover:text-indigo-600">Signature</Link>
             <Link href="/printables" className="text-gray-500 hover:text-indigo-600 font-semibold text-indigo-600">Printables</Link>
             <Link href="/blog" className="text-gray-500 hover:text-indigo-600">Blog</Link>
-            <Link href="/search" aria-label="Search the site" className="text-gray-500 hover:text-indigo-600"><span aria-hidden="true">&#128269;</span></Link>
+            <Link href="/search" aria-label="Search the site" className="text-gray-500 hover:text-indigo-600"><BrandIcon name="search" size={18} /></Link>
           </nav>
-          <SearchForm className="md:hidden" />
+          <SearchForm className="xl:hidden" />
           {/* Mobile navigation button */}
           <Link
             href="/printables"
-            className="hidden sm:inline-block md:hidden text-xs bg-indigo-50 text-indigo-600 px-3 py-1.5 rounded-full font-bold"
+            className="hidden sm:inline-block xl:hidden text-xs bg-indigo-50 text-indigo-600 px-3 py-1.5 rounded-full font-bold"
           >
             All Templates
           </Link>
@@ -116,14 +116,14 @@ export default function PlatformLayout({
           {/* Related Tools & Articles cluster links */}
           <div id="related-resources" className="border-t border-gray-150 pt-6">
             <h2 className="text-2xl font-bold text-gray-800 mb-4">Related Tools & Guides</h2>
-            <div className="grid sm:grid-cols-2 gap-4">
+            <div className="not-prose grid sm:grid-cols-2 gap-4">
               {config.relatedTools.map((tool) => (
                 <Link
                   key={tool.href}
                   href={tool.href}
                   className="block bg-white rounded-xl border border-gray-150 p-4 hover:border-indigo-200 shadow-sm transition-all"
                 >
-                  <span className="font-bold text-indigo-600 text-sm block">⚙️ {tool.name}</span>
+                  <span className="font-bold text-indigo-600 text-sm flex items-center gap-2"><BrandIcon name="tool" size={18} className="text-brand" /> {tool.name}</span>
                   <span className="text-xxs text-gray-400 mt-1 block">Customize presets inside workspace</span>
                 </Link>
               ))}
@@ -133,7 +133,7 @@ export default function PlatformLayout({
                   href={art.href}
                   className="block bg-white rounded-xl border border-gray-150 p-4 hover:border-indigo-200 shadow-sm transition-all"
                 >
-                  <span className="font-bold text-emerald-600 text-sm block">📝 {art.name}</span>
+                  <span className="font-bold text-emerald-600 text-sm flex items-center gap-2"><BrandIcon name="article" size={18} className="text-brand" /> {art.name}</span>
                   <span className="text-xxs text-gray-400 mt-1 block">Read supporting cluster guide</span>
                 </Link>
               ))}
@@ -141,10 +141,8 @@ export default function PlatformLayout({
           </div>
 
           {/* Author Section & Date */}
-          <div id="author-bio" className="mt-12 bg-white rounded-2xl border border-gray-200 p-6 shadow-sm flex items-start gap-4">
-            <div className="w-12 h-12 rounded-full bg-indigo-150 flex items-center justify-center text-xl flex-shrink-0">
-              ✍️
-            </div>
+          <div id="author-bio" className="not-prose mt-12 bg-white rounded-2xl border border-gray-200 p-6 shadow-sm flex items-start gap-4">
+            <BrandIconTile name="author" size={24} className="w-12 h-12 rounded-full flex-shrink-0" />
             <div>
               <div className="flex flex-wrap items-center gap-2 mb-1">
                 <h4 className="font-bold text-gray-800 text-sm">{config.author.name}</h4>

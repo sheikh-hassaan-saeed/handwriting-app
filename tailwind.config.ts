@@ -11,6 +11,11 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        brand: {
+          DEFAULT: "#1B3499",
+          sky: "#7FA8D8",
+          soft: "#EEF2FB",
+        },
       },
       fontFamily: {
         caveat: ["var(--font-caveat)", "cursive"],

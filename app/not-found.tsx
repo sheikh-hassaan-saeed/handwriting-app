@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
@@ -21,7 +22,7 @@ export default function NotFound() {
     <>
       <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <Link href="/" className="text-xl font-bold text-indigo-600 tracking-tight">HandwritingMaker</Link>
+          <BrandLogo />
         </div>
       </header>
       <main className="max-w-2xl mx-auto px-4 py-16 text-gray-800">

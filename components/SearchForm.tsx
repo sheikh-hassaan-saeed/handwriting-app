@@ -1,3 +1,5 @@
+import BrandIcon from "./BrandIcon";
+
 interface SearchFormProps {
   defaultValue?: string;
   className?: string;
@@ -24,7 +26,7 @@ export default function SearchForm({ defaultValue = "", className = "", large = 
         className={
           large
             ? "w-full rounded-l-xl border border-gray-300 bg-white px-4 py-3 text-base focus:border-indigo-500 focus:outline-none"
-            : "w-24 sm:w-36 rounded-l-full border border-gray-200 bg-gray-50 px-3 py-1.5 text-sm focus:border-indigo-400 focus:bg-white focus:outline-none"
+            : "w-[4.5rem] sm:w-36 rounded-l-full border border-gray-200 bg-gray-50 px-2.5 sm:px-3 py-1.5 text-xs sm:text-sm focus:border-indigo-400 focus:bg-white focus:outline-none"
         }
       />
       <button
@@ -32,10 +34,10 @@ export default function SearchForm({ defaultValue = "", className = "", large = 
         className={
           large
             ? "rounded-r-xl bg-indigo-600 px-5 py-3 text-base font-semibold text-white hover:bg-indigo-700"
-            : "rounded-r-full border border-l-0 border-gray-200 bg-indigo-50 px-3 py-1.5 text-sm font-semibold text-indigo-600 hover:bg-indigo-100"
+            : "rounded-r-full border border-l-0 border-gray-200 bg-indigo-50 px-2.5 sm:px-3 py-1.5 text-sm font-semibold text-indigo-600 hover:bg-indigo-100"
         }
       >
-        {large ? "Search" : <span aria-hidden="true">&#128269;</span>}
+        {large ? "Search" : <BrandIcon name="search" size={16} />}
         {!large && <span className="sr-only">Search</span>}
       </button>
     </form>

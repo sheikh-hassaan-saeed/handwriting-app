@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
+import BrandIcon from "@/components/BrandIcon";
 import {
   FONTS,
   PAPERS,
@@ -324,9 +325,9 @@ export default function AnimatedHandwritingGenerator() {
             </button>
             <button
               onClick={handleReplay}
-              className="w-full py-2.5 px-4 rounded-lg border-2 border-gray-300 text-gray-600 font-semibold text-sm hover:bg-gray-50 transition-colors"
+              className="w-full py-2.5 px-4 rounded-lg border-2 border-gray-300 text-gray-600 font-semibold text-sm hover:bg-gray-50 transition-colors inline-flex items-center justify-center gap-2"
             >
-              ↺ Replay
+              <BrandIcon name="reset" size={16} /> Replay
             </button>
             <button
               onClick={handleDownloadGIF}

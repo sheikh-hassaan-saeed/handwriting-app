@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import { notFound } from "next/navigation";
 import { BLOG_ARTICLES, AUTHOR_INFO } from "@/lib/seo";
@@ -153,9 +154,7 @@ export default function dynamicBlogPage({ params }: Props) {
       {/* Nav Header */}
       <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <Link href="/" className="text-xl font-bold text-indigo-600 tracking-tight">
-            HandwritingMaker
-          </Link>
+          <BrandLogo />
           <nav className="hidden md:flex items-center gap-5 text-sm font-medium">
             <Link href="/" className="text-gray-500 hover:text-indigo-600">Handwriting</Link>
             <Link href="/notebook-paper" className="text-gray-500 hover:text-indigo-600">Notebook Paper</Link>

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandIcon from "@/components/BrandIcon";
+import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import Breadcrumbs from "@/components/platform/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -126,7 +128,7 @@ function ArticleImage({
           aria-label={alt}
           role="img"
         >
-          <span className="text-3xl mb-3">🖼️</span>
+          <BrandIcon name="image" size={32} className="text-brand mb-3" />
           <p className="text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-2">
             Image {index}
           </p>
@@ -257,9 +259,7 @@ export default function BlogPost() {
 
       <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <Link href="/" className="text-xl font-bold text-indigo-600 tracking-tight">
-            HandwritingMaker
-          </Link>
+          <BrandLogo />
           <Link href="/" className="text-sm text-indigo-600 hover:underline font-medium">
             Free Handwriting Tool
           </Link>

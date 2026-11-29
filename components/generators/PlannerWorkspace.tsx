@@ -2,6 +2,7 @@
 
 import React, { useRef, useEffect, useCallback } from "react";
 import { drawPlanner, PlannerType } from "@/lib/plannerRender";
+import BrandIcon from "@/components/BrandIcon";
 
 interface PlannerWorkspaceProps {
   type: PlannerType;
@@ -95,9 +96,9 @@ export default function PlannerWorkspace({ type }: PlannerWorkspaceProps) {
           </button>
           <button
             onClick={handlePrint}
-            className="w-full py-2 px-4 rounded-lg bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-sm transition-colors"
+            className="w-full py-2 px-4 rounded-lg bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-sm transition-colors inline-flex items-center justify-center gap-2"
           >
-            🖨️ Print Direct
+            <BrandIcon name="printer" size={18} /> Print Direct
           </button>
         </div>
       </aside>

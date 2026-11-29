@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 import { SEO_DATA } from "@/lib/seo";
 import { SITE_URL } from "@/lib/constants";
 import SiteFooter from "@/components/SiteFooter";
@@ -45,8 +46,8 @@ export default function PrintableHandwritingWorksheetsHub() {
 
       <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <Link href="/" className="text-xl font-bold text-indigo-600 tracking-tight">HandwritingMaker</Link>
-          <nav className="flex items-center gap-4">
+          <BrandLogo />
+          <nav className="hidden sm:flex items-center gap-4">
             <Link href="/" className="text-sm text-slate-600 hover:text-indigo-600 transition-colors">Home</Link>
             <Link href="/blog" className="text-sm text-slate-600 hover:text-indigo-600 transition-colors">Blog</Link>
           </nav>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import SearchForm from "@/components/SearchForm";
 import { SITE_URL } from "@/lib/constants";
@@ -31,9 +32,7 @@ export default function SearchPage({ searchParams }: { searchParams: { q?: strin
     <>
       <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
-          <Link href="/" className="text-xl font-bold text-indigo-600 tracking-tight">
-            HandwritingMaker
-          </Link>
+          <BrandLogo />
           <nav className="hidden sm:flex items-center gap-5 text-sm font-medium">
             <Link href="/" className="text-gray-500 hover:text-indigo-600">Home</Link>
             <Link href="/blog" className="text-gray-500 hover:text-indigo-600">Blog</Link>

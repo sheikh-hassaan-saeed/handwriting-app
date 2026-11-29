@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
@@ -118,8 +119,8 @@ export default function CursiveStrokesForBeginners() {
 
       <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-          <Link href="/" className="text-xl font-bold text-indigo-600 tracking-tight">HandwritingMaker</Link>
-          <nav className="flex items-center gap-6 text-sm font-medium">
+          <BrandLogo />
+          <nav className="hidden sm:flex items-center gap-6 text-sm font-medium">
             <Link href="/blog" className="text-gray-600 hover:text-indigo-600 transition-colors">Blog</Link>
             <Link href="/" className="bg-indigo-600 text-white px-4 py-1.5 rounded-lg hover:bg-indigo-700 transition-colors">
               Free Tool →
