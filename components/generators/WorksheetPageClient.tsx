@@ -9,6 +9,7 @@ import {
   PaperSize,
 } from "@/lib/worksheetRender";
 import FaqAccordion from "@/components/FaqAccordion";
+import SearchForm from "@/components/SearchForm";
 
 interface WorksheetPageClientProps {
   config: {
@@ -449,10 +450,12 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
             <Link href="/signature-generator" className="hover:text-indigo-600 transition-colors">Signature</Link>
             <Link href="/printables" className="hover:text-indigo-600 transition-colors">Templates</Link>
             <Link href="/blog" className="hover:text-indigo-600 transition-colors">Guides</Link>
+            <Link href="/search" aria-label="Search the site" className="hover:text-indigo-600 transition-colors"><span aria-hidden="true">&#128269;</span></Link>
           </nav>
+          <SearchForm className="md:hidden" />
           <Link
             href="/contact"
-            className="text-xs bg-indigo-50 hover:bg-indigo-100 text-indigo-600 px-4 py-2 rounded-full font-bold transition-all"
+            className="hidden sm:inline-block text-xs bg-indigo-50 hover:bg-indigo-100 text-indigo-600 px-4 py-2 rounded-full font-bold transition-all"
           >
             Help & Support
           </Link>
@@ -1019,6 +1022,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
               <Link href="/privacy-policy" className="hover:text-indigo-600 transition-colors">Privacy Policy</Link>
               <Link href="/terms" className="hover:text-indigo-600 transition-colors">Terms</Link>
               <Link href="/disclaimer" className="hover:text-indigo-600 transition-colors">Disclaimer</Link>
+              <Link href="/site-map" className="hover:text-indigo-600 transition-colors">Sitemap</Link>
             </nav>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-8">

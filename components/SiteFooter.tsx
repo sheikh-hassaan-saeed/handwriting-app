@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SearchForm from "./SearchForm";
 
 export default function SiteFooter() {
   return (
@@ -13,6 +14,7 @@ export default function SiteFooter() {
           <Link href="/signature-generator" className="text-gray-600 hover:text-indigo-600 hover:underline">Signature Generator</Link>
           <Link href="/printables" className="text-gray-600 hover:text-indigo-600 hover:underline">Printables</Link>
         </nav>
+        <SearchForm className="justify-center mt-4" />
       </div>
       <div className="max-w-7xl mx-auto px-4 pb-6 pt-3 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-500">
         <span>© {new Date().getFullYear()} HandwritingMaker. Free to use, forever.</span>
@@ -24,6 +26,7 @@ export default function SiteFooter() {
           <Link href="/privacy-policy" className="hover:text-indigo-600 hover:underline">Privacy Policy</Link>
           <Link href="/terms" className="hover:text-indigo-600 hover:underline">Terms</Link>
           <Link href="/disclaimer" className="hover:text-indigo-600 hover:underline">Disclaimer</Link>
+          <Link href="/site-map" className="hover:text-indigo-600 hover:underline">Sitemap</Link>
         </nav>
       </div>
     </footer>

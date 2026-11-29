@@ -5,6 +5,7 @@ import SEOComponent from "./SEOComponent";
 import Breadcrumbs from "./Breadcrumbs";
 import FaqAccordion from "../FaqAccordion";
 import { renderMarkdown } from "@/lib/markdown";
+import SearchForm from "../SearchForm";
 
 interface PlatformLayoutProps {
   path: string;
@@ -43,11 +44,13 @@ export default function PlatformLayout({
             <Link href="/signature-generator" className="text-gray-500 hover:text-indigo-600">Signature</Link>
             <Link href="/printables" className="text-gray-500 hover:text-indigo-600 font-semibold text-indigo-600">Printables</Link>
             <Link href="/blog" className="text-gray-500 hover:text-indigo-600">Blog</Link>
+            <Link href="/search" aria-label="Search the site" className="text-gray-500 hover:text-indigo-600"><span aria-hidden="true">&#128269;</span></Link>
           </nav>
+          <SearchForm className="md:hidden" />
           {/* Mobile navigation button */}
           <Link
             href="/printables"
-            className="md:hidden text-xs bg-indigo-50 text-indigo-600 px-3 py-1.5 rounded-full font-bold"
+            className="hidden sm:inline-block md:hidden text-xs bg-indigo-50 text-indigo-600 px-3 py-1.5 rounded-full font-bold"
           >
             All Templates
           </Link>
@@ -63,7 +66,7 @@ export default function PlatformLayout({
         <section className="bg-gradient-to-br from-indigo-50 to-white py-10 px-4 text-center border-b border-indigo-100">
           <div className="max-w-4xl mx-auto">
             <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3">{config.h1}</h1>
-            <p className="text-gray-600 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto">
+            <p className="text-gray-600 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto">
               {config.intro}
             </p>
           </div>
@@ -93,13 +96,13 @@ export default function PlatformLayout({
           {contentMarkdown && (
             <div
               id="features-guide"
-              className="mb-8 text-sm sm:text-base not-prose"
+              className="mb-8 text-base not-prose"
               dangerouslySetInnerHTML={{ __html: renderMarkdown(contentMarkdown) }}
             />
           )}
 
           <div className="mb-8 border-t border-gray-150 pt-6">
-            <p className="text-gray-600 leading-relaxed text-sm">{config.conclusion}</p>
+            <p className="text-gray-600 leading-relaxed text-base">{config.conclusion}</p>
           </div>
 
           {/* FAQ Accordions */}
@@ -174,6 +177,7 @@ export default function PlatformLayout({
             <Link href="/privacy-policy" className="hover:text-indigo-600">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-indigo-600">Terms</Link>
             <Link href="/disclaimer" className="hover:text-indigo-600">Disclaimer</Link>
+            <Link href="/site-map" className="hover:text-indigo-600">Sitemap</Link>
           </nav>
         </div>
       </footer>

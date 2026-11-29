@@ -11,7 +11,10 @@ function inline(s: string): string {
     .replace(/`([^`]+)`/g, "<code class='bg-gray-100 text-indigo-600 px-1.5 py-0.5 rounded text-sm font-mono'>$1</code>")
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>")
-    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "<a href='$2' class='text-indigo-600 hover:underline font-semibold'>$1</a>");
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_m, text: string, href: string) =>
+      /^https?:\/\//i.test(href)
+        ? `<a href='${href}' target='_blank' rel='noopener noreferrer' class='text-indigo-600 hover:underline font-semibold'>${text}</a>`
+        : `<a href='${href}' class='text-indigo-600 hover:underline font-semibold'>${text}</a>`);
 }
 
 const isTableRow = (l: string) => /^\s*\|.*\|\s*$/.test(l);

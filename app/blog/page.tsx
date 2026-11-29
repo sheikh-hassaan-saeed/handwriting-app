@@ -3,6 +3,7 @@ import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import { SITE_URL } from "@/lib/constants";
 import { BLOG_ARTICLES } from "@/lib/seo";
+import { STATIC_BLOG_POSTS as staticPosts } from "@/lib/site-index";
 
 export const metadata: Metadata = {
   title: "Handwriting Blog  -  Tips, Guides & Resources | HandwritingMaker",
@@ -12,66 +13,6 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/blog`,
   },
 };
-
-// Static posts in the filesystem
-const staticPosts = [
-  {
-    slug: "cursive-handwriting-practice-sheets",
-    title: "Free Cursive Handwriting Practice Sheets (Printable PDF for All Levels)",
-    description:
-      "Download free printable cursive handwriting practice sheets for beginners to advanced. PDF format, all 26 letters, words and sentences included. Print and start today.",
-    readTime: "14 min read",
-    category: "Cursive Writing",
-  },
-  {
-    slug: "how-to-improve-handwriting-as-an-adult",
-    title: "How to Improve Handwriting as an Adult (7 Techniques That Actually Work)",
-    description:
-      "Struggling with messy handwriting as an adult? Here are 7 practical techniques for neater handwriting, with free practice sheets and simple daily drills.",
-    readTime: "12 min read",
-    category: "Handwriting Improvement",
-  },
-  {
-    slug: "how-to-convert-handwriting-to-a-font",
-    title: "How to Convert Your Handwriting into a Font (Free and Paid Methods)",
-    description:
-      "Learn how to convert handwriting to a font for free using Calligraphr, FontForge, or MyScriptFont, plus tips for clean scans and installing your font.",
-    readTime: "9 min read",
-    category: "Handwriting Fonts",
-  },
-  {
-    slug: "best-handwriting-practice-sheets-for-adults",
-    title: "Best Handwriting Practice Sheets for Adults (Free Printables)",
-    description:
-      "Discover the best free handwriting practice sheets for adults, including cursive and print printables, plus how to use them and track your progress.",
-    readTime: "10 min read",
-    category: "Handwriting Practice",
-  },
-  {
-    slug: "how-to-make-cursive-handwriting-practice-sheets",
-    title: "How to Make Cursive Handwriting Practice Sheets (Free Generator)",
-    description:
-      "Learn how to make cursive handwriting practice sheets by hand or generate them free online, plus a full cursive letter formation guide for beginners.",
-    readTime: "8 min read",
-    category: "Cursive Writing",
-  },
-  {
-    slug: "handwriting-without-tears-alternatives-free",
-    title: "Free Handwriting Without Tears Worksheet Maker (Alternatives)",
-    description:
-      "Looking for a free Handwriting Without Tears worksheet maker? Generate custom practice sheets and printables for extra at-home practice in seconds.",
-    readTime: "8 min read",
-    category: "Handwriting for Kids",
-  },
-  {
-    slug: "cursive-strokes-for-beginners",
-    title: "Cursive Strokes for Beginners: The 5 Shapes Behind Every Letter",
-    description:
-      "Learn the five core cursive strokes before tackling any letter. Understanding upstrokes, downstrokes, ovals, loops, and joins makes the entire cursive alphabet easier to learn.",
-    readTime: "9 min read",
-    category: "Cursive Writing",
-  },
-];
 
 export default function BlogIndex() {
   // Convert database articles to match post format

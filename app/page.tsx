@@ -31,6 +31,14 @@ export default function Home() {
     "@type": "WebSite",
     "name": "HandwritingMaker",
     "url": "https://www.handwritingmaker.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://www.handwritingmaker.com/search?q={search_term_string}",
+      },
+      "query-input": "required name=search_term_string",
+    },
   };
 
   const orgSchema = {

@@ -20,7 +20,7 @@ export default function AboutPage() {
         <h2 className="text-xl font-bold text-gray-800 mb-4">Who runs HandwritingMaker</h2>
         <p className="text-sm text-gray-600 leading-relaxed mb-4">
           HandwritingMaker is built and run by{" "}
-          <a href="https://sheikhhassaan.com" className="text-indigo-600 hover:underline" rel="noopener">
+          <a href="https://sheikhhassaan.com" className="text-indigo-600 hover:underline" target="_blank" rel="noopener noreferrer">
             Sheikh Hassaan Saeed
           </a>
           , a web developer and graphic designer from Pakistan. I made it so anyone can create clean, printable
