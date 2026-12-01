@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Script from "next/script";
 import { SITE_URL } from "@/lib/constants";
+
+const GA_ID = "G-06KQ5KMNHZ";
 
 export const metadata: Metadata = {
   title: "Text to Handwriting Converter  -  Free Online Tool | HandwritingMaker",
@@ -70,6 +73,15 @@ export default function RootLayout({
       </head>
       <body className="antialiased bg-gray-50 text-gray-900">
         {children}
+        {/* Google Analytics 4. Consent defaults to "denied" in the EEA, UK and
+            Switzerland until the visitor accepts in Google's consent message
+            (AdSense Privacy & messaging), which updates these signals. */}
+        <Script id="ga-consent" strategy="afterInteractive">
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('js',new Date());gtag('config','${GA_ID}');`}
+        </Script>
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
       </body>
     </html>
   );

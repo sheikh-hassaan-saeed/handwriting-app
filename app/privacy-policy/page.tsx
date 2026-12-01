@@ -3,10 +3,12 @@ import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | HandwritingMaker",
   description: "HandwritingMaker privacy policy: how we handle data, advertising, and cookies.",
+  ...socialMeta("Privacy Policy | HandwritingMaker", "HandwritingMaker privacy policy: how we handle data, advertising, and cookies.", "/privacy-policy", "website"),
   alternates: { canonical: `${SITE_URL}/privacy-policy` },
 };
 
@@ -22,7 +24,7 @@ export default function PrivacyPolicy() {
 
       <main className="max-w-3xl mx-auto px-4 py-12 text-gray-800">
         <h1 className="text-3xl font-extrabold text-gray-900 mb-2">Privacy Policy</h1>
-        <p className="text-sm text-gray-400 mb-10">Effective date: June 9, 2026. Last updated: November 20, 2026</p>
+        <p className="text-sm text-gray-400 mb-10">Effective date: June 9, 2026. Last updated: December 1, 2026</p>
 
         <div className="space-y-10 text-[15px] leading-relaxed">
 
@@ -109,10 +111,16 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-xl font-bold text-gray-900 mb-3">4. Analytics</h2>
             <p>
-              The Site does not currently run Google Analytics or any other analytics script. We review
-              aggregate search performance (queries, impressions and clicks) in Google Search Console, which
-              does not place cookies on your device. If we add an analytics tool in the future, this section will
-              be updated before it goes live. Google Analytics cookies, where used, can be opted out of with the{" "}
+              The Site uses Google Analytics 4, a web analytics service provided by Google, to understand how
+              visitors use the Site: for example, which pages are visited, how visitors arrive (such as from a
+              search engine), the type of device and browser, and the approximate country or city. Google
+              Analytics uses cookies and similar technologies to collect this information, and Google processes
+              it on our behalf under its own privacy policy. We use these reports only in aggregate to improve the
+              Site; we do not use them to identify individual visitors. The text you type into our generators is
+              processed in your browser and is not sent to Google Analytics. Visitors in the European Economic
+              Area, the United Kingdom and Switzerland are asked for consent before analytics cookies are used. We
+              also review aggregate search performance in Google Search Console and Bing Webmaster Tools. You can
+              opt out of Google Analytics with the{" "}
               <a
                 href="https://tools.google.com/dlpage/gaoptout"
                 target="_blank"
