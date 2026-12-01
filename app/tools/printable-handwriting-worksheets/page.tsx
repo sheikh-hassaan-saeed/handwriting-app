@@ -5,6 +5,7 @@ import { SEO_DATA } from "@/lib/seo";
 import { SITE_URL } from "@/lib/constants";
 import SiteFooter from "@/components/SiteFooter";
 import FaqAccordion from "@/components/FaqAccordion";
+import { socialMeta } from "@/lib/social-meta";
 
 const PATH = "/tools/printable-handwriting-worksheets";
 const config = SEO_DATA[PATH];
@@ -12,15 +13,8 @@ const config = SEO_DATA[PATH];
 export const metadata: Metadata = {
   title: config.title,
   description: config.description,
+  ...socialMeta(config.title, config.description, PATH),
   alternates: { canonical: `${SITE_URL}${PATH}` },
-  openGraph: {
-    title: config.title,
-    description: config.description,
-    url: `${SITE_URL}${PATH}`,
-    siteName: "HandwritingMaker",
-    type: "website",
-  },
-  twitter: { card: "summary_large_image", title: config.title, description: config.description },
 };
 
 const faqItems = [
@@ -168,7 +162,7 @@ export default function PrintableHandwritingWorksheetsHub() {
               <h2 className="text-xl font-extrabold text-slate-900 mb-4 pb-2 border-b border-slate-200">All-rounders</h2>
               <div className="grid sm:grid-cols-2 gap-4">
                 {[
-                  { href: "/tools/handwriting-worksheet-creator", name: "Handwriting Worksheet Creator", desc: "The flagship builder: any spelling list, sight words, or vocabulary turned into a clean worksheet." },
+                  { href: "/tools/handwriting-worksheet-creator", name: "Spelling Worksheet Maker", desc: "The flagship builder: any spelling list, sight words, or vocabulary turned into a clean worksheet." },
                   { href: "/tools/handwriting-practice-sheets", name: "Handwriting Practice Sheets", desc: "Quick custom sheets with built-in presets for the alphabet, numbers, and common words." },
                 ].map((tool) => (
                   <Link key={tool.href} href={tool.href} className="block border border-slate-200 rounded-xl p-5 hover:border-indigo-300 hover:shadow-sm transition-all bg-white group">
@@ -194,8 +188,8 @@ export default function PrintableHandwritingWorksheetsHub() {
           <div className="max-w-3xl mx-auto text-center">
             <p className="text-sm text-slate-600 leading-relaxed">
               Not sure where to begin? The{" "}
-              <Link href="/tools/handwriting-worksheet-creator" className="text-indigo-600 font-semibold hover:underline">
-                Handwriting Worksheet Creator
+              <Link href="/" className="text-indigo-600 font-semibold hover:underline">
+                handwriting worksheet generator
               </Link>{" "}
               is the most flexible starting point: type any words and print a custom sheet in seconds.
             </p>

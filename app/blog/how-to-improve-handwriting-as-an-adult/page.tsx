@@ -6,6 +6,7 @@ import SiteFooter from "@/components/SiteFooter";
 import Breadcrumbs from "@/components/platform/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 const PAGE_URL = `${SITE_URL}/blog/how-to-improve-handwriting-as-an-adult`;
 
@@ -15,22 +16,7 @@ export const metadata: Metadata = {
   description:
     "Struggling with messy handwriting as an adult? Here are 7 practical techniques for neater handwriting, with free practice sheets and simple daily drills.",
   metadataBase: new URL(SITE_URL),
-  openGraph: {
-    title:
-      "How to Improve Handwriting as an Adult (7 Techniques That Actually Work)",
-    description:
-      "Struggling with messy handwriting as an adult? Here are 7 practical techniques for neater handwriting, with free practice sheets and simple daily drills.",
-    url: PAGE_URL,
-    siteName: "HandwritingMaker",
-    type: "article",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title:
-      "How to Improve Handwriting as an Adult (7 Techniques That Actually Work)",
-    description:
-      "Struggling with messy handwriting as an adult? Here are 7 practical techniques for neater handwriting, with free practice sheets and simple daily drills.",
-  },
+  ...socialMeta("How to Improve Handwriting as an Adult (7 Techniques That Actually Work)", "Struggling with messy handwriting as an adult? Here are 7 practical techniques for neater handwriting, with free practice sheets and simple daily drills.", "/blog/how-to-improve-handwriting-as-an-adult", "article"),
   alternates: {
     canonical: PAGE_URL,
   },
@@ -792,8 +778,8 @@ export default function BlogPost() {
               </Link>{" "}
               at HandwritingMaker.com. For fully custom sheets built from any word list
               or sentence you choose, the{" "}
-              <Link href="/tools/handwriting-worksheet-creator" className="text-indigo-600 font-semibold hover:underline">
-                worksheet creator
+              <Link href="/" className="text-indigo-600 font-semibold hover:underline">
+                handwriting worksheet generator
               </Link>{" "}
               gives you complete control over layout, line height, and repetitions.
             </p>

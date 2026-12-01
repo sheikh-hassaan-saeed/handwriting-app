@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SEO_DATA } from "@/lib/seo";
 import WorksheetPageClient from "@/components/generators/WorksheetPageClient";
+import { socialMeta } from "@/lib/social-meta";
 
 interface PageProps {
   params: {
@@ -39,20 +40,9 @@ export function generateMetadata({ params }: PageProps): Metadata {
   return {
     title: config.title,
     description: config.description,
+    ...socialMeta(config.title, config.description, path),
     alternates: {
       canonical: `https://www.handwritingmaker.com${path}`,
-    },
-    openGraph: {
-      title: config.title,
-      description: config.description,
-      url: `https://www.handwritingmaker.com${path}`,
-      siteName: "HandwritingMaker",
-      type: "website",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: config.title,
-      description: config.description,
     },
   };
 }

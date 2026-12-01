@@ -5,6 +5,7 @@ import SiteFooter from "@/components/SiteFooter";
 import PracticeSheetGenerator from "@/components/PracticeSheetGenerator";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 const TITLE = "Handwriting Practice Sheet Generator - Free";
 const DESCRIPTION =
@@ -14,19 +15,8 @@ const PAGE_URL = `${SITE_URL}/tools/handwriting-practice-sheets`;
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
+  ...socialMeta(TITLE, DESCRIPTION, "/tools/handwriting-practice-sheets", "website"),
   metadataBase: new URL(SITE_URL),
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: PAGE_URL,
-    siteName: "HandwritingMaker",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: TITLE,
-    description: DESCRIPTION,
-  },
   alternates: {
     canonical: PAGE_URL,
   },
@@ -197,9 +187,9 @@ export default function HandwritingPracticeSheetsPage() {
                 href="/tools/handwriting-worksheet-creator"
                 className="block bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md hover:border-indigo-200 transition-all p-5"
               >
-                <span className="font-semibold text-gray-900">Handwriting Worksheet Creator</span>
+                <span className="font-semibold text-gray-900">Spelling Worksheet Maker</span>
                 <p className="text-sm text-gray-500 mt-1">
-                  Build custom worksheets from any name, word list, or sentence.
+                  Turn a spelling list, sight words or vocabulary into a printable practice sheet.
                 </p>
               </Link>
               <Link

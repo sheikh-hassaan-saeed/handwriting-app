@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/constants";
 const staticPosts = [
   {
     slug: "cursive-handwriting-practice-sheets",
-    title: "Free Cursive Handwriting Practice Sheets (Printable PDF for All Levels)",
+    title: "Free Cursive Handwriting Practice Sheets: Daily Practice PDF for All Levels",
     description: "Download free printable cursive handwriting practice sheets for beginners to advanced. PDF format, all 26 letters, words and sentences included. Print and start today.",
     date: "2026-06-15",
   },
@@ -22,7 +22,7 @@ const staticPosts = [
   },
   {
     slug: "best-handwriting-practice-sheets-for-adults",
-    title: "Best Handwriting Practice Sheets for Adults (Free Printables)",
+    title: "Handwriting Practice Sheets for Adults: Free Printable PDF Worksheets",
     description: "Discover the best free handwriting practice sheets for adults, including cursive and print printables, plus how to use them and track your progress.",
     date: "2026-06-22",
   },

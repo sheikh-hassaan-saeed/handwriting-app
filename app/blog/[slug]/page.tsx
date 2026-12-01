@@ -9,6 +9,7 @@ import { SITE_URL } from "@/lib/constants";
 import Breadcrumbs from "@/components/platform/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
 import { renderMarkdown, extractHeadings } from "@/lib/markdown";
+import { socialMeta } from "@/lib/social-meta";
 
 interface Props {
   params: {
@@ -31,20 +32,9 @@ export function generateMetadata({ params }: Props): Metadata {
   return {
     title: article.title,
     description: article.description,
+    ...socialMeta(article.title, article.description, `/blog/${article.slug}`, "article"),
     alternates: {
       canonical: pageUrl,
-    },
-    openGraph: {
-      title: article.title,
-      description: article.description,
-      url: pageUrl,
-      siteName: "HandwritingMaker",
-      type: "article",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: article.title,
-      description: article.description,
     },
   };
 }

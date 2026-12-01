@@ -4,28 +4,18 @@ import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import Breadcrumbs from "@/components/platform/Breadcrumbs";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
-const TITLE = "Best Handwriting Practice Sheets for Adults (Free Printables)";
+const TITLE = "Handwriting Practice Sheets for Adults: Free Printable PDF Worksheets";
 const DESCRIPTION =
-  "Discover the best free handwriting practice sheets for adults, including cursive and print printables, plus how to use them and track your progress.";
+  "Free handwriting practice sheets for adults: print and cursive worksheets as PDFs, simple handwriting exercises, and how to use them to improve your handwriting.";
 const PAGE_URL = `${SITE_URL}/blog/best-handwriting-practice-sheets-for-adults`;
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
+  ...socialMeta(TITLE, DESCRIPTION, "/blog/best-handwriting-practice-sheets-for-adults", "article"),
   metadataBase: new URL(SITE_URL),
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: PAGE_URL,
-    siteName: "HandwritingMaker",
-    type: "article",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: TITLE,
-    description: DESCRIPTION,
-  },
   alternates: {
     canonical: PAGE_URL,
   },
@@ -47,7 +37,7 @@ const breadcrumbSchema = {
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
     { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
-    { "@type": "ListItem", position: 3, name: "Best Handwriting Practice Sheets for Adults", item: PAGE_URL },
+    { "@type": "ListItem", position: 3, name: "Handwriting Practice Sheets for Adults", item: PAGE_URL },
   ],
 };
 
@@ -64,7 +54,7 @@ export default function BlogPost() {
         </div>
       </header>
 
-      <Breadcrumbs items={[{ name: "Blog", href: "/blog" }, { name: "Best Handwriting Practice Sheets for Adults", href: "/blog/best-handwriting-practice-sheets-for-adults" }]} />
+      <Breadcrumbs items={[{ name: "Blog", href: "/blog" }, { name: "Handwriting Practice Sheets for Adults", href: "/blog/best-handwriting-practice-sheets-for-adults" }]} />
 
       <main className="bg-white">
         <div className="bg-gradient-to-br from-indigo-50 to-white border-b border-indigo-100 py-10 px-4">
@@ -73,7 +63,7 @@ export default function BlogPost() {
               Handwriting Practice
             </p>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight mb-4">
-              Best Handwriting Practice Sheets for Adults (Free Printables)
+              Handwriting Practice Sheets for Adults (Free Printable PDF Worksheets)
             </h1>
             <p className="text-gray-500 text-sm">By HandwritingMaker · 10 min read</p>
           </div>
@@ -131,6 +121,37 @@ export default function BlogPost() {
               lined handwriting paper
             </Link>{" "}
             generator lets you dial in any line height from 40 to 140px and download a clean, watermark-free PDF.
+          </p>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Print Handwriting Worksheets for Adults (Free PDF)</h2>
+          <p>
+            Print handwriting, where each letter stands alone, is the quickest style to make neat again because you can fix one letter at a time. To make a free print handwriting worksheet for adults as a PDF, open the{" "}
+            <Link href="/tools/handwriting-practice-sheets" className="text-indigo-600 font-semibold hover:underline">
+              handwriting practice sheets generator
+            </Link>
+            , choose the print style, type a sentence you actually write often, such as your address or a line from a book, and download the PDF. For a sheet built from a list of words, the{" "}
+            <Link href="/" className="text-indigo-600 font-semibold hover:underline">
+              handwriting worksheet generator
+            </Link>{" "}
+            lays each word out on three-line guides.
+          </p>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Handwriting Exercises for Adults</h2>
+          <p>
+            A few minutes of simple exercises before each sheet loosen the hand and make the practice itself more useful. These are common penmanship drills and need nothing but a pen and lined paper:
+          </p>
+          <ul className="list-disc pl-5 mt-4 space-y-2">
+            <li><strong>Straight lines:</strong> a row of evenly spaced vertical strokes, then a row of slanted ones, to train consistent spacing and angle.</li>
+            <li><strong>Ovals and circles:</strong> a row of joined ovals moved from the shoulder and forearm rather than the fingers, which loosens a tight grip.</li>
+            <li><strong>Waves and loops:</strong> a continuous row of small loops (like a line of lowercase e) to practise rhythm and even height.</li>
+            <li><strong>Letter height check:</strong> write the alphabet once and mark any letter that rises above or drops below the guidelines; those letters become the focus of that day&apos;s sheet.</li>
+          </ul>
+          <p className="mt-4">
+            Keep the warm-up to two or three minutes, then move on to the sheet. If you want a structured plan beyond these drills, the guide on{" "}
+            <Link href="/blog/how-to-improve-handwriting-as-an-adult" className="text-indigo-600 font-semibold hover:underline">
+              how to improve handwriting as an adult
+            </Link>{" "}
+            covers grip, posture and a weekly routine.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">How to Use Practice Sheets Effectively</h2>

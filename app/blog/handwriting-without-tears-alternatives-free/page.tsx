@@ -5,6 +5,7 @@ import SiteFooter from "@/components/SiteFooter";
 import Breadcrumbs from "@/components/platform/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 const TITLE = "Free Handwriting Without Tears Worksheet Maker (Alternatives)";
 const DESCRIPTION =
@@ -14,19 +15,8 @@ const PAGE_URL = `${SITE_URL}/blog/handwriting-without-tears-alternatives-free`;
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
+  ...socialMeta(TITLE, DESCRIPTION, "/blog/handwriting-without-tears-alternatives-free", "article"),
   metadataBase: new URL(SITE_URL),
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: PAGE_URL,
-    siteName: "HandwritingMaker",
-    type: "article",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: TITLE,
-    description: DESCRIPTION,
-  },
   alternates: {
     canonical: PAGE_URL,
   },
@@ -196,7 +186,7 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Free Online Worksheet Makers for Kids</h2>
           <p>
             A number of free, browser-based tools let you type a word or sentence and generate a printable practice sheet instantly. Our own{" "}
-            <Link href="/tools/handwriting-worksheet-creator" className="text-indigo-600 font-semibold hover:underline">
+            <Link href="/" className="text-indigo-600 font-semibold hover:underline">
               handwriting worksheet maker
             </Link>{" "}
             is one example: type a child&apos;s name, a spelling word list, or a sentence, choose a layout and how many times each word repeats, pick dotted or solid guidelines, and download a print-ready PDF, all for free and with no account required.
@@ -254,7 +244,7 @@ export default function BlogPost() {
               Type a name, word list, or sentence and download a print-ready handwriting worksheet, free and with no account needed.
             </p>
             <Link
-              href="/tools/handwriting-worksheet-creator"
+              href="/"
               className="inline-block bg-indigo-600 text-white font-semibold px-7 py-3 rounded-xl hover:bg-indigo-700 transition-colors text-sm"
             >
               Try the Worksheet Maker Free

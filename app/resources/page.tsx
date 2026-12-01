@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PlatformLayout from "@/components/platform/PlatformLayout";
 import { SEO_DATA } from "@/lib/seo";
+import { socialMeta } from "@/lib/social-meta";
 
 const PATH = "/resources";
 const config = SEO_DATA[PATH];
@@ -8,6 +9,7 @@ const config = SEO_DATA[PATH];
 export const metadata: Metadata = {
   title: config.title,
   description: config.description,
+  ...socialMeta(config.title, config.description, PATH),
   alternates: { canonical: PATH },
 };
 
@@ -16,7 +18,7 @@ const article = `
 
 A classroom rarely needs one generic worksheet. It needs this week's spelling list, a sheet with a particular child's name on it, or paper that matches the ruling your school uses. These tools are built for that kind of quick, specific print job.
 
-- **Weekly spelling and sight words:** the [Handwriting Worksheet Creator](/tools/handwriting-worksheet-creator) takes any word list and repeats it across the page. Switch between print and cursive and between dotted tracing and solid letters.
+- **Weekly spelling and sight words:** the [Spelling Worksheet Maker](/tools/handwriting-worksheet-creator) takes any word list and repeats it across the page. Switch between print and cursive and between dotted tracing and solid letters.
 - **Grade-level sheets:** the [kindergarten](/tools/handwriting-worksheets-kindergarten), [1st grade](/tools/handwriting-worksheets-grade-1) and [2nd grade](/tools/handwriting-worksheets-grade-2) pages open with line heights of 80px, 70px and 60px, so the guides get smaller as writers get older. Treat these as starting points and adjust the slider to match your school's paper.
 - **Names for every child:** the [Name Tracing Generator](/tools/name-tracing-generator) builds a personalised tracing sheet from any name. Type each name, download, and print a batch before the week begins.
 - **Letters and sentences:** use the [alphabet letter tracing worksheets](/tools/alphabet-tracing-generator) for A to Z, and the [Sentence Tracing Generator](/tools/sentence-tracing-generator) once children can handle whole lines.

@@ -4,6 +4,7 @@ import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import Breadcrumbs from "@/components/platform/Breadcrumbs";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 const TITLE = "How to Convert Your Handwriting into a Font (Free and Paid Methods)";
 const DESCRIPTION =
@@ -13,19 +14,8 @@ const PAGE_URL = `${SITE_URL}/blog/how-to-convert-handwriting-to-a-font`;
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
+  ...socialMeta(TITLE, DESCRIPTION, "/blog/how-to-convert-handwriting-to-a-font", "article"),
   metadataBase: new URL(SITE_URL),
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: PAGE_URL,
-    siteName: "HandwritingMaker",
-    type: "article",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: TITLE,
-    description: DESCRIPTION,
-  },
   alternates: {
     canonical: PAGE_URL,
   },

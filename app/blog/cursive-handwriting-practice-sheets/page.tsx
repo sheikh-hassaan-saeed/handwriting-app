@@ -6,30 +6,16 @@ import SiteFooter from "@/components/SiteFooter";
 import Image from "next/image";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 const PAGE_URL = `${SITE_URL}/blog/cursive-handwriting-practice-sheets`;
 
 export const metadata: Metadata = {
-  title: "Free Cursive Handwriting Practice Sheets (Printable PDF for All Levels)",
+  title: "Free Cursive Handwriting Practice Sheets: Daily Practice PDF for All Levels",
   description:
-    "Download free printable cursive handwriting practice sheets for beginners to advanced. PDF format, all 26 letters, words and sentences included. Print and start today.",
+    "Free printable cursive handwriting practice sheets and a daily practice plan: print a PDF for each day, from single letters to full sentences, for beginners to advanced.",
   metadataBase: new URL(SITE_URL),
-  openGraph: {
-    title:
-      "Free Cursive Handwriting Practice Sheets (Printable PDF for All Levels)",
-    description:
-      "Download free printable cursive handwriting practice sheets for beginners to advanced. PDF format, all 26 letters, words and sentences included. Print and start today.",
-    url: PAGE_URL,
-    siteName: "HandwritingMaker",
-    type: "article",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title:
-      "Free Cursive Handwriting Practice Sheets (Printable PDF for All Levels)",
-    description:
-      "Download free printable cursive handwriting practice sheets for beginners to advanced. PDF format, all 26 letters, words and sentences included.",
-  },
+  ...socialMeta("Free Cursive Handwriting Practice Sheets: Daily Practice PDF for All Levels", "Free printable cursive handwriting practice sheets and a daily practice plan: print a PDF for each day, from single letters to full sentences, for beginners to advanced.", "/blog/cursive-handwriting-practice-sheets", "article"),
   alternates: {
     canonical: PAGE_URL,
   },
@@ -39,7 +25,7 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "Free Cursive Handwriting Practice Sheets (Printable PDF for All Levels)",
+    "Free Cursive Handwriting Practice Sheets: Daily Practice PDF for All Levels",
   description:
     "Download free printable cursive handwriting practice sheets for beginners to advanced.",
   author: { "@type": "Organization", name: "HandwritingMaker" },
@@ -251,7 +237,7 @@ export default function CursivePracticeSheetsPost() {
 
         {/* H1 */}
         <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight mb-6">
-          Free Cursive Handwriting Practice Sheets (Printable PDF for All Levels)
+          Free Cursive Handwriting Practice Sheets: Daily Practice PDF for All Levels
         </h1>
 
         {/* Meta info */}
@@ -528,6 +514,26 @@ export default function CursivePracticeSheetsPost() {
             compare today&apos;s version to last week&apos;s because you are writing the same
             sentence. Progress becomes visible on paper, and visible progress keeps you
             showing up for the next session.
+          </p>
+
+          <h2>Daily Cursive Handwriting Practice: A 4-Week PDF Plan</h2>
+          <p>
+            Daily cursive handwriting practice works best when every day has a clear job. Print
+            one PDF sheet per day and keep each session to about 15 minutes. Use the free{" "}
+            <Link href="/tools/cursive-practice-sheets">cursive practice sheets</Link>{" "}
+            generator to make each day&apos;s sheet, or the{" "}
+            <Link href="/tools/cursive-alphabet-practice-sheets">cursive alphabet practice sheets</Link>{" "}
+            for the letter weeks.
+          </p>
+          <ul>
+            <li><strong>Week 1, letters:</strong> trace the lowercase alphabet in dotted mode, a few letters a day, grouped by shape (the small loops e, l, h, then the ovals a, c, d, g, o, q).</li>
+            <li><strong>Week 2, joins:</strong> practice common pairs such as &ldquo;th&rdquo;, &ldquo;er&rdquo;, &ldquo;ou&rdquo; and &ldquo;an&rdquo;, then short words built from them.</li>
+            <li><strong>Week 3, words:</strong> one list of ten everyday words per day, traced once and then copied twice without the dotted guide.</li>
+            <li><strong>Week 4, sentences:</strong> one sentence per day, written three times, ending with a sentence you choose yourself.</li>
+          </ul>
+          <p>
+            Keep the capitals for a fifth week if they still feel unfamiliar. Date each sheet and
+            keep them in order, so you can compare day 1 with day 28.
           </p>
 
           {/* H2: How to Use Effectively */}

@@ -4,6 +4,7 @@ import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 const TITLE = "Cursive Strokes for Beginners: The 5 Shapes Behind Every Letter";
 const DESCRIPTION =
@@ -13,19 +14,8 @@ const PAGE_URL = `${SITE_URL}/blog/cursive-strokes-for-beginners`;
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
+  ...socialMeta(TITLE, DESCRIPTION, "/blog/cursive-strokes-for-beginners", "article"),
   metadataBase: new URL(SITE_URL),
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: PAGE_URL,
-    siteName: "HandwritingMaker",
-    type: "article",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: TITLE,
-    description: DESCRIPTION,
-  },
   alternates: {
     canonical: PAGE_URL,
   },

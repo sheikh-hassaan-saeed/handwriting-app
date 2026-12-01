@@ -38,7 +38,7 @@ export const AUTHOR_INFO = {
 export const SEO_DATA: Record<string, SEOPageConfig> = {
   // HOMEPAGE
   "/": {
-    title: "Free Handwriting Worksheet Generator | HandwritingMaker",
+    title: "Free Handwriting Worksheet Generator & Maker | HandwritingMaker",
     description: "Create free printable handwriting worksheets instantly. Adjust spacing, choose print or cursive styles, and download a ready-to-print A4/Letter PDF.",
     h1: "Free Handwriting Worksheet Generator",
     intro: "Create handwriting worksheets, practice sheets, and tracing templates for kids, toddlers, or adults in seconds. Type a child's name, list of spelling words, or sentences. Customize guidelines, choose print or cursive font styles, set repetitions, and generate a printable PDF instantly.",
@@ -308,7 +308,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "How many lines are typical for handwriting practice sheets?", a: "Normally 10 to 15 lines of practice per session is ideal. This builds muscle memory without causing hand fatigue. Younger children often start with 5 large lines." },
     ],
     relatedTools: [
-      { name: "Calligraphy Practice Maker", href: "/calligraphy" },
+      { name: "Calligraphy Guidelines Generator", href: "/calligraphy" },
       { name: "Letter Tracing Worksheets", href: "/letter-tracing" },
       { name: "Printable Lined Paper", href: "/notebook-paper" },
     ],
@@ -326,9 +326,9 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
 
   // CALLIGRAPHY
   "/calligraphy": {
-    title: "Free Calligraphy Practice Generator - Slant Guidelines PDF",
-    description: "Generate free calligraphy practice sheets online. Print templates for Copperplate, Spencerian, Chancery Italic, Modern Calligraphy, or Brush Lettering with custom slant lines.",
-    h1: "Calligraphy Practice Sheet Generator",
+    title: "Calligraphy Guidelines Generator: Free Practice Sheets PDF | HandwritingMaker",
+    description: "Free calligraphy guidelines generator: print guide sheets with slant lines and x-height for Copperplate, Spencerian, Italic, modern and brush lettering. PDF download.",
+    h1: "Calligraphy Guidelines Generator & Practice Sheets",
     intro: "Calligraphy requires rigorous geometric consistency to produce beautiful script curves. Professional worksheets utilize angled grid overlays (slant lines) to guide your hand's angle and vertical ratios (ascenders and descenders) to align letter forms. Print custom calligraphy guides for dip pen, brush pen, or fountain pen penmanship.",
     conclusion: "Practice strokes, loops, minimum drills, and alphabetical letters using custom slants built to size.",
     lastUpdated: "2026-06-26",
@@ -339,7 +339,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Handwriting Practice Sheets", href: "/handwriting-practice" },
-      { name: "Signature Generator", href: "/signature-generator" },
+      { name: "Signature Maker", href: "/signature-generator" },
     ],
     relatedArticles: [
       { name: "Cursive Strokes for Beginners", href: "/blog/cursive-strokes-for-beginners" },
@@ -354,24 +354,26 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
 
   // SIGNATURE
   "/signature-generator": {
-    title: "Free Online Signature Generator - Draw Typed Signatures | HandwritingMaker",
-    description: "Generate free handwritten signatures online from your typed name. Choose from 8 elegant script styles, adjust colors, toggle transparent backgrounds. Download PNG, SVG, PDF.",
-    h1: "Free Online Signature Generator",
+    title: "Signature Maker: Free Online Signature Generator | HandwritingMaker",
+    description: "Free online signature maker: type your name, pick one of 8 handwritten styles, add an underline and download a transparent PNG, SVG or PDF. No signup.",
+    h1: "Free Online Signature Maker",
     intro: "Having a clean signature is essential for adding a personal touch to emails, newsletters, digital letters, and contract sign-offs. Our signature maker gives you instant access to 8 distinct handwritten personalities - from minimal cursive strokes to bold luxury calligraphy sweeps. Toggle the transparent background option to fit the download cleanly on any document page.",
-    conclusion: "Get a vector SVG signature or high-res transparent PNG signature in seconds, entirely free.",
-    lastUpdated: "2026-06-26",
+    conclusion: "Make a handwritten-style signature in seconds: type your name, choose a style and download a transparent PNG, SVG or PDF, free and without an account.",
+    lastUpdated: "2026-12-01",
     author: AUTHOR_INFO,
     faqs: [
-      { q: "Are these generated signatures legally binding?", a: "Yes, in many jurisdictions (such as under the ESIGN Act in the US), a typed signature that represents your intent to sign a document is legally binding. However, for official notary transactions or highly secure contracts, you should use standard encrypted e-signature platforms." },
+      { q: "Are these generated signatures legally binding?", a: "It depends on the country and the document. Many places accept an electronic signature for everyday agreements (in the US, the ESIGN Act covers many of them), but some documents need a wet-ink, witnessed or certified e-signature. Check what the other party requires before using a generated signature on anything important. This is not legal advice." },
+      { q: "Is this signature maker free?", a: "Yes. There is no signup, no watermark and no limit. The signature is drawn in your browser and the name you type is not sent to a server." },
+      { q: "Can I make a handwritten signature with a transparent background?", a: "Yes. The background is transparent by default, so the PNG sits cleanly over a signature line in a PDF, Word document or email signature. Switch it to white if you need a solid background." },
       { q: "How do I add the signature to a PDF document?", a: "Download the signature as a transparent PNG. Open your document reader (e.g. Adobe Acrobat), select 'Sign' or 'Insert Image', and upload the PNG. Drag and position the signature over the sign line." },
     ],
     relatedTools: [
-      { name: "Calligraphy Practice Maker", href: "/calligraphy" },
-      { name: "Text to Handwriting Converter", href: "/" },
+      { name: "Calligraphy Guidelines Generator", href: "/calligraphy" },
+      { name: "Handwriting Worksheet Generator", href: "/" },
     ],
     relatedArticles: [
     ],
-    breadcrumbs: [{ name: "Signature Generator", href: "/signature-generator" }],
+    breadcrumbs: [{ name: "Signature Maker", href: "/signature-generator" }],
     softwareSchema: {
       name: "Signature Generator",
       description: "Generates handwritten styled e-signatures from typed names.",
@@ -607,7 +609,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     faqs: [],
     relatedTools: [
       { name: "Handwriting Practice Sheets", href: "/handwriting-practice" },
-      { name: "Signature Generator", href: "/signature-generator" },
+      { name: "Signature Maker", href: "/signature-generator" },
     ],
     relatedArticles: [],
     breadcrumbs: [{ name: "Fonts Guide", href: "/fonts" }],
@@ -672,10 +674,10 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     breadcrumbs: [{ name: "Blog", href: "/blog" }],
   },
   "/tools/handwriting-worksheet-creator": {
-    title: "Free Custom Handwriting Worksheet Creator | HandwritingMaker",
-    description: "Create personalized handwriting worksheets in seconds. Enter any spelling list or vocabulary words, select block print or cursive styles, and print for free.",
-    h1: "Free Custom Handwriting Worksheet Creator",
-    intro: "This is the most flexible tool on the site, the one to reach for when no specialized generator quite fits. Type spelling lists, sight words, or vocabulary terms, and the creator lays them out as clean practice worksheets with proper guidelines, ready to download as a print-ready PDF.",
+    title: "Spelling Worksheet Maker: Free Printable Word List Practice | HandwritingMaker",
+    description: "Make your own spelling worksheets free. Type a spelling list, sight words or vocabulary, choose print or cursive and dotted tracing, then print an editable-on-demand PDF.",
+    h1: "Free Spelling Worksheet Maker",
+    intro: "Make your own spelling worksheets in a minute. Type this week's spelling list, sight words or vocabulary terms, and the maker lays every word out on handwriting guidelines in print or cursive, with dotted letters to trace or solid letters to copy, ready to download as a printable PDF.",
     conclusion: "Generate your custom worksheets now and save time preparing classroom materials.",
     lastUpdated: "2026-11-02",
     author: AUTHOR_INFO,
@@ -683,6 +685,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { q: "Can I enter a whole spelling list at once?", a: "Yes. Type or paste the full list with words separated by spaces or line breaks, choose your layout, and the creator spreads the words across the sheet automatically." },
       { q: "How is this different from the Tracing Worksheet Generator?", a: "The Tracing Worksheet Generator is tuned for one job: dotted-line tracing practice with presets for young learners. The creator is the flexible all-rounder: any words, any style, print or cursive, for any age." },
       { q: "Can I make some sheets in print and others in cursive?", a: "Yes. Every sheet you generate can use either style, so you can print Monday's list in block letters and Friday's in cursive from the same word list." },
+      { q: "Can I edit the spelling worksheet later?", a: "The worksheet is rebuilt from the text box every time, so to edit it you change the words and download again. Keep your list in a note or document and paste it in whenever you need a new copy." },
       { q: "Is there a limit to how many words I can enter?", a: "There's no set limit. Enter a short list or a long one. Very long lists simply flow onto additional lines, and you can split them across multiple sheets if you prefer shorter practice sessions." },
     ],
     relatedTools: [
@@ -705,8 +708,8 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { title: "PDF download", desc: "Print-ready on A4 or Letter, no watermark, no signup." },
     ],
     extraSection: {
-      heading: "When to use the creator",
-      body: "Use this tool when the practice content matters more than the format: the weekly spelling list, unit vocabulary, the sight words your class is stuck on. The specialized generators (tracing, cursive, grade-level) offer tuned presets for common jobs; the creator covers everything else. A typical week: Monday’s spelling list becomes Monday’s worksheet, Tuesday’s vocabulary becomes Tuesday’s sheet, each one printed in under a minute.",
+      heading: "Make Your Own Spelling Worksheets Each Week",
+      body: "Use this tool when the practice content matters more than the format: the weekly spelling list, unit vocabulary, the sight words your class is stuck on. For general handwriting practice, the handwriting worksheet generator on the home page uses the same tool with general-purpose presets. A typical week: Monday’s spelling list becomes Monday’s worksheet, Tuesday’s vocabulary becomes Tuesday’s sheet, each one printed in under a minute.",
     },
     whoItsFor: [
       { bold: "Classroom teachers", desc: "Turn each week’s spelling list into a printed worksheet in minutes: one input box, one download, thirty identical sheets." },
@@ -714,7 +717,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { bold: "Tutors", desc: "Print targeted sheets for individual students, focusing each session’s worksheet on exactly the words that student needs." },
     ],
     relatedClosingLineHtml: "For ready-made tracing practice, try the <a href=\"/tools/tracing-worksheet-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Tracing Worksheet Generator</a>, or the <a href=\"/tools/name-tracing-generator\" class=\"text-indigo-600 font-semibold hover:underline\">Name Tracing Worksheets</a> for personalized name sheets.",
-    breadcrumbs: [{ name: "Handwriting Worksheet Creator", href: "/tools/handwriting-worksheet-creator" }]
+    breadcrumbs: [{ name: "Spelling Worksheet Maker", href: "/tools/handwriting-worksheet-creator" }]
   },
   // NOTE: "/tools/custom-handwriting-worksheets" was merged into "/tools/printable-handwriting-worksheets"
   // on 2026-10-07 (301 redirect in next.config.mjs): identical generator preset, was a true orphan

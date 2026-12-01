@@ -5,11 +5,13 @@ import SiteFooter from "@/components/SiteFooter";
 import { SITE_URL } from "@/lib/constants";
 import { BLOG_ARTICLES } from "@/lib/seo";
 import { STATIC_BLOG_POSTS as staticPosts } from "@/lib/site-index";
+import { socialMeta } from "@/lib/social-meta";
 
 export const metadata: Metadata = {
   title: "Handwriting Blog  -  Tips, Guides & Resources | HandwritingMaker",
   description:
     "Free handwriting improvement guides, tips, and resources from HandwritingMaker. Learn how to improve your handwriting, practice techniques, and more.",
+  ...socialMeta("Handwriting Blog  -  Tips, Guides & Resources | HandwritingMaker", "Free handwriting improvement guides, tips, and resources from HandwritingMaker. Learn how to improve your handwriting, practice techniques, and more.", "/blog", "website"),
   alternates: {
     canonical: `${SITE_URL}/blog`,
   },

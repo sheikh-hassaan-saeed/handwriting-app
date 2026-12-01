@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PlatformLayout from "@/components/platform/PlatformLayout";
 import { SEO_DATA } from "@/lib/seo";
+import { socialMeta } from "@/lib/social-meta";
 
 const PATH = "/handwriting-practice";
 const config = SEO_DATA[PATH];
@@ -8,6 +9,7 @@ const config = SEO_DATA[PATH];
 export const metadata: Metadata = {
   title: config.title,
   description: config.description,
+  ...socialMeta(config.title, config.description, PATH),
   alternates: { canonical: PATH },
 };
 
@@ -17,7 +19,7 @@ const article = `
 | If you are... | Use this | Why |
 | :--- | :--- | :--- |
 | An adult tidying print or relearning cursive | [Handwriting practice sheets](/tools/handwriting-practice-sheets) | Type a sentence you really write and print rows of it in print, cursive or dotted trace, with 5 to 20 lines per page |
-| A teacher planning a spelling or sight-word week | [Handwriting worksheet creator](/tools/handwriting-worksheet-creator) | Repeats a word list in single-word, two-word or sentence layouts |
+| A teacher planning a spelling or sight-word week | [spelling worksheet maker](/tools/handwriting-worksheet-creator) | Repeats a word list in single-word, two-word or sentence layouts |
 | Helping a preschooler or kindergartener | [Tracing worksheet generator](/tools/tracing-worksheet-generator) or [name tracing](/tools/name-tracing-generator) | Dotted letters to trace, built around the child's own name or letters |
 | Learning joined-up writing | [Cursive practice sheets](/tools/cursive-practice-sheets) and [cursive alphabet sheets](/tools/cursive-alphabet-practice-sheets) | Connected script with dotted tracing or solid copy lines |
 | Matching a school grade | [Kindergarten](/tools/handwriting-worksheets-kindergarten), [1st grade](/tools/handwriting-worksheets-grade-1), [2nd grade](/tools/handwriting-worksheets-grade-2) | Line heights of 80px, 70px and 60px as starting points |
