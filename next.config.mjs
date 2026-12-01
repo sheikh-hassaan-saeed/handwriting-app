@@ -122,11 +122,6 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: "/letter-tracing/name/:slug*",
-        destination: "/tools/name-tracing-generator",
-        permanent: true,
-      },
-      {
         source: "/tools/blank-handwriting-paper",
         destination: "/tools/handwriting-paper-generator",
         permanent: true,

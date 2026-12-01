@@ -33,7 +33,7 @@ Preschoolers usually do best with large, bold letters, few rows, and a picture c
 
 ## From letters to names and sentences
 
-Once individual letters are steady, a child's own name is usually the most motivating next word to trace. The free [name tracing worksheets](/tools/name-tracing-generator) generator takes any name and repeats it down the page. For older children ready for whole phrases, the [Sentence Tracing Generator](/tools/sentence-tracing-generator) applies the same dotted guides to sentences and copywork.
+Once individual letters are steady, a child's own name is usually the most motivating next word to trace. The free [name tracing worksheets](/tools/name-tracing-generator) generator takes any name and repeats it down the page. There are also ready-made [name tracing worksheets for popular names](/letter-tracing/name), each with a letter-by-letter guide. For older children ready for whole phrases, the [Sentence Tracing Generator](/tools/sentence-tracing-generator) applies the same dotted guides to sentences and copywork.
 
 ## Printing letter tracing pages
 

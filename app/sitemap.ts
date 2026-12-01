@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/constants";
 import { SEO_DATA, BLOG_ARTICLES } from "@/lib/seo";
+import { BABY_NAMES } from "@/lib/names";
+import { namePath, NAME_PAGE_LAST_UPDATED } from "@/lib/name-pages";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Legacy tools still active on the website
@@ -68,10 +70,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.3,
   }));
 
+  // 6. Name tracing pages and their A-Z index
+  const namePages = ["/letter-tracing/name", ...BABY_NAMES.map(namePath)].map((path) => ({
+    url: `${SITE_URL}${path}`,
+    lastModified: NAME_PAGE_LAST_UPDATED,
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
   // Use Map to deduplicate entries by URL
   const uniqueEntriesMap = new Map<string, { url: string; lastModified: string; changeFrequency: "weekly" | "monthly" | "yearly"; priority: number }>();
 
-  [...configPages, ...toolsPages, ...staticBlogPages, ...dynamicBlogPages, ...legalPages].forEach((entry) => {
+  [...configPages, ...toolsPages, ...staticBlogPages, ...dynamicBlogPages, ...legalPages, ...namePages].forEach((entry) => {
     uniqueEntriesMap.set(entry.url, entry);
   });
 

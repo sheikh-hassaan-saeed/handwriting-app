@@ -798,7 +798,8 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Tracing Worksheet Generator", href: "/tools/tracing-worksheet-generator" },
-      { name: "Letter Tracing Worksheets", href: "/letter-tracing" }
+      { name: "Letter Tracing Worksheets", href: "/letter-tracing" },
+      { name: "Name Tracing Worksheets by Name (A to Z)", href: "/letter-tracing/name" }
     ],
     relatedArticles: [
       { name: "How Letter Tracing Worksheets Support Development", href: "/blog/how-letter-tracing-helps" }
