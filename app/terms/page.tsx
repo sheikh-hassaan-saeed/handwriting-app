@@ -3,10 +3,12 @@ import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import { SITE_URL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 export const metadata: Metadata = {
   title: "Terms of Service | HandwritingMaker",
   description: "Terms of service for using HandwritingMaker, the free online handwriting worksheet and printable generator.",
+  ...socialMeta("Terms of Service | HandwritingMaker", "Terms of service for using HandwritingMaker, the free online handwriting worksheet and printable generator.", "/terms", "website"),
   alternates: { canonical: `${SITE_URL}/terms` },
 };
 

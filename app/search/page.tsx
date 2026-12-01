@@ -5,10 +5,12 @@ import SiteFooter from "@/components/SiteFooter";
 import SearchForm from "@/components/SearchForm";
 import { SITE_URL } from "@/lib/constants";
 import { searchSite } from "@/lib/site-index";
+import { socialMeta } from "@/lib/social-meta";
 
 export const metadata: Metadata = {
   title: "Search | HandwritingMaker",
   description: "Search HandwritingMaker's free handwriting tools, printable templates and guides.",
+  ...socialMeta("Search | HandwritingMaker", "Search HandwritingMaker's free handwriting tools, printable templates and guides.", "/search", "website"),
   alternates: { canonical: `${SITE_URL}/search` },
   // Result pages are thin by nature: keep them out of the index but let crawlers follow links.
   robots: { index: false, follow: true },

@@ -6,11 +6,13 @@ import Breadcrumbs from "@/components/platform/Breadcrumbs";
 import SearchForm from "@/components/SearchForm";
 import { SITE_URL } from "@/lib/constants";
 import { getSiteIndex, SECTION_ORDER } from "@/lib/site-index";
+import { socialMeta } from "@/lib/social-meta";
 
 export const metadata: Metadata = {
   title: "Site Map: All Tools, Templates and Guides | HandwritingMaker",
   description:
     "A complete list of HandwritingMaker pages: handwriting and tracing worksheet generators, notebook paper templates, printable planners and guides.",
+  ...socialMeta("Site Map: All Tools, Templates and Guides | HandwritingMaker", "A complete list of HandwritingMaker pages: handwriting and tracing worksheet generators, notebook paper templates, printable planners and guides.", "/site-map", "website"),
   alternates: { canonical: `${SITE_URL}/site-map` },
 };
 

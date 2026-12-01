@@ -3,10 +3,12 @@ import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import { SITE_URL, CONTACT_EMAIL } from "@/lib/constants";
+import { socialMeta } from "@/lib/social-meta";
 
 export const metadata: Metadata = {
   title: "Disclaimer | HandwritingMaker",
   description: "What HandwritingMaker's worksheets, tools and articles are (and aren't) intended for, plus notes on trademarks and printing accuracy.",
+  ...socialMeta("Disclaimer | HandwritingMaker", "What HandwritingMaker's worksheets, tools and articles are (and aren't) intended for, plus notes on trademarks and printing accuracy.", "/disclaimer", "website"),
   alternates: { canonical: `${SITE_URL}/disclaimer` },
 };
 

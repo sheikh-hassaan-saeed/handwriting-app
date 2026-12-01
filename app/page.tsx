@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SEO_DATA } from "@/lib/seo";
 import WorksheetPageClient from "@/components/generators/WorksheetPageClient";
+import { socialMeta } from "@/lib/social-meta";
 
 const PATH = "/";
 const config = SEO_DATA[PATH];
@@ -8,20 +9,9 @@ const config = SEO_DATA[PATH];
 export const metadata: Metadata = {
   title: config.title,
   description: config.description,
+  ...socialMeta(config.title, config.description, PATH),
   alternates: {
     canonical: "https://www.handwritingmaker.com",
-  },
-  openGraph: {
-    title: config.title,
-    description: config.description,
-    url: "https://www.handwritingmaker.com",
-    siteName: "HandwritingMaker",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: config.title,
-    description: config.description,
   },
 };
 
