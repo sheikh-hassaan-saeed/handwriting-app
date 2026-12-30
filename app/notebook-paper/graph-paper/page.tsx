@@ -20,7 +20,7 @@ This graph paper is a plain square grid. The default square is about 5 mm, which
 
 ## Who it suits
 
-Graph paper is for work where position matters: plotting graphs, drawing geometry, sketching floor plans, scaling a drawing, or laying out lettering and pixel art. Students use it for coordinate geometry and science results, and designers use it for quick layouts. For free-form sketching where full lines get in the way, [dot grid paper](/notebook-paper/dot-grid) has the same 5 mm spacing with dots instead of lines.
+Graph paper is for work where position matters: plotting graphs, drawing geometry, sketching floor plans, scaling a drawing, or laying out lettering and pixel art. Students use it for coordinate geometry and science results, and designers use it for quick layouts. For free-form sketching where full lines get in the way, [dot grid paper](/notebook-paper/dot-grid) has the same 5 mm spacing with dots instead of lines. For dots instead of lines, the [dot grid paper](/notebook-paper/dot-grid) template uses the same 5 mm spacing.
 
 ## A worked setup
 

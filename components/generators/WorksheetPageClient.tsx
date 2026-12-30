@@ -1015,7 +1015,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
             <p className="text-xxs text-slate-400 leading-normal">
               Free browser-based generators for handwriting worksheets, tracing sheets, lined paper, Cornell notes, calligraphy guides, and typed signatures.
             </p>
-            <span className="text-xxs text-slate-400 block pt-2">© {new Date().getFullYear()} HandwritingMaker. Free to use, forever.</span>
+            <span className="text-xxs text-slate-400 block pt-2">© {new Date().getFullYear()} HandwritingMaker. Free to use.</span>
             <nav className="flex flex-wrap gap-x-3 gap-y-1 pt-2 text-xxs font-medium" aria-label="Site information">
               <Link href="/about" className="hover:text-indigo-600 transition-colors">About</Link>
               <Link href="/contact" className="hover:text-indigo-600 transition-colors">Contact</Link>
@@ -1038,6 +1038,7 @@ export default function WorksheetPageClient({ config, initialPreset }: Worksheet
               <span className="text-xs font-bold text-slate-800 uppercase tracking-wider block">Tracing Tools</span>
               <nav className="flex flex-col gap-2 text-xxs font-medium" aria-label="Tracing tools footer navigation">
                 <Link href="/letter-tracing" className="hover:text-indigo-600 transition-colors">Letter Tracing Hub</Link>
+                <Link href="/number-tracing" className="hover:text-indigo-600 transition-colors">Number Tracing</Link>
                 <Link href="/tools/name-tracing-generator" className="hover:text-indigo-600 transition-colors">Name Tracing worksheets</Link>
                 <Link href="/tools/alphabet-tracing-generator" className="hover:text-indigo-600 transition-colors">Alphabet Tracing Creator</Link>
                 <Link href="/tools/tracing-worksheet-generator" className="hover:text-indigo-600 transition-colors">Dotted Line Worksheets</Link>

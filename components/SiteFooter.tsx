@@ -8,6 +8,7 @@ export default function SiteFooter() {
         <nav className="flex flex-wrap gap-x-4 gap-y-2 justify-center text-xs font-semibold" aria-label="Tools footer navigation">
           <Link href="/handwriting-practice" className="text-gray-600 hover:text-indigo-600 hover:underline">Handwriting Practice</Link>
           <Link href="/letter-tracing" className="text-gray-600 hover:text-indigo-600 hover:underline">Letter Tracing</Link>
+          <Link href="/number-tracing" className="text-gray-600 hover:text-indigo-600 hover:underline">Number Tracing</Link>
           <Link href="/notebook-paper" className="text-gray-600 hover:text-indigo-600 hover:underline">Notebook Paper</Link>
           <Link href="/cornell-notes" className="text-gray-600 hover:text-indigo-600 hover:underline">Cornell Notes</Link>
           <Link href="/calligraphy" className="text-gray-600 hover:text-indigo-600 hover:underline">Calligraphy</Link>
@@ -17,7 +18,7 @@ export default function SiteFooter() {
         <SearchForm className="justify-center mt-4" />
       </div>
       <div className="max-w-7xl mx-auto px-4 pb-6 pt-3 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-500">
-        <span>© {new Date().getFullYear()} HandwritingMaker. Free to use, forever.</span>
+        <span>© {new Date().getFullYear()} HandwritingMaker. Free to use.</span>
         <nav className="flex flex-wrap gap-x-4 gap-y-2 justify-center text-xs" aria-label="Footer navigation">
           <Link href="/" className="hover:text-indigo-600 hover:underline">Home</Link>
           <Link href="/blog" className="hover:text-indigo-600 hover:underline">Blog</Link>

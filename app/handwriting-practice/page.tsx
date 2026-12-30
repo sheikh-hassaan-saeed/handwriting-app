@@ -24,6 +24,7 @@ const article = `
 | Learning joined-up writing | [Cursive practice sheets](/tools/cursive-practice-sheets) and [cursive alphabet sheets](/tools/cursive-alphabet-practice-sheets) | Connected script with dotted tracing or solid copy lines |
 | Matching a school grade | [Kindergarten](/tools/handwriting-worksheets-kindergarten), [1st grade](/tools/handwriting-worksheets-grade-1), [2nd grade](/tools/handwriting-worksheets-grade-2) | Line heights of 80px, 70px and 60px as starting points |
 | Just needing the paper | [Notebook paper](/notebook-paper) or [handwriting paper generator](/tools/handwriting-paper-generator) | Blank ruled sheets with no text on them |
+| Printing a ready-made sheet quickly | [Printable handwriting worksheets](/tools/printable-handwriting-worksheets) | Starting points for common practice sheets |
 
 ## What good handwriting practice involves
 

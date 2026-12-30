@@ -4,6 +4,7 @@ import BrandLogo from "@/components/BrandLogo";
 import SiteFooter from "@/components/SiteFooter";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
+import { AUTHOR_INFO } from "@/lib/seo";
 import { socialMeta } from "@/lib/social-meta";
 
 const TITLE = "Cursive Strokes for Beginners: The 5 Shapes Behind Every Letter";
@@ -26,7 +27,7 @@ const articleSchema = {
   "@type": "Article",
   headline: TITLE,
   description: DESCRIPTION,
-  author: { "@type": "Organization", name: "HandwritingMaker" },
+  author: { "@type": "Person", name: AUTHOR_INFO.name, url: `${SITE_URL}/about`, sameAs: AUTHOR_INFO.sameAs },
   publisher: { "@type": "Organization", name: "HandwritingMaker", url: SITE_URL },
   mainEntityOfPage: PAGE_URL,
 };
@@ -138,7 +139,7 @@ export default function CursiveStrokesForBeginners() {
         </h1>
 
         <div className="flex items-center gap-4 text-sm text-gray-400 mb-8 pb-8 border-b border-gray-100">
-          <span>By HandwritingMaker</span>
+          <span>By <Link href="/about" className="hover:underline">Sheikh Hassaan Saeed</Link></span>
           <span>·</span>
           <span>10 min read</span>
         </div>

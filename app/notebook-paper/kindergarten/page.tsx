@@ -32,7 +32,7 @@ The row height slider starts at 64 px and ranges from 5 px to 100 px. If rows ar
 
 ## Printing tips
 
-Print at 100% or "Actual size". Thicker pencils and chunky crayons suit these tall rows, and a laminated copy used with a dry-erase pen can be reused again and again. Because each page holds only eight or nine rows, you may need a few sheets for a practice session, and the PDF download can include several pages. For letter-by-letter dotted practice instead of blank rows, try the [alphabet tracing generator](/tools/alphabet-tracing-generator).
+Print at 100% or "Actual size". Thicker pencils and chunky crayons suit these tall rows, and a laminated copy used with a dry-erase pen can be reused again and again. Because each page holds only eight or nine rows, you may need a few sheets for a practice session, and the PDF download can include several pages. For letter-by-letter dotted practice instead of blank rows, try the [alphabet tracing generator](/tools/alphabet-tracing-generator). For numbers, the [number tracing worksheets](/number-tracing) give dotted digits to trace, with a counting picture at the top.
 `;
 
 export default function KindergartenPaperPage() {

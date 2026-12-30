@@ -6,6 +6,7 @@ import SiteFooter from "@/components/SiteFooter";
 import Breadcrumbs from "@/components/platform/Breadcrumbs";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
+import { AUTHOR_INFO } from "@/lib/seo";
 import { socialMeta } from "@/lib/social-meta";
 
 const PAGE_URL = `${SITE_URL}/blog/how-to-improve-handwriting-as-an-adult`;
@@ -29,7 +30,7 @@ const articleSchema = {
     "How to Improve Handwriting as an Adult (7 Techniques That Actually Work)",
   description:
     "Struggling with messy handwriting as an adult? Discover 7 practical techniques to improve your handwriting fast.",
-  author: { "@type": "Organization", name: "HandwritingMaker" },
+  author: { "@type": "Person", name: AUTHOR_INFO.name, url: `${SITE_URL}/about`, sameAs: AUTHOR_INFO.sameAs },
   publisher: {
     "@type": "Organization",
     name: "HandwritingMaker",
@@ -264,7 +265,7 @@ export default function BlogPost() {
               How to Improve Handwriting as an Adult (7 Techniques That Actually
               Work)
             </h1>
-            <p className="text-gray-500 text-sm">By HandwritingMaker · 12 min read</p>
+            <p className="text-gray-500 text-sm">By <Link href="/about" className="hover:underline">Sheikh Hassaan Saeed</Link> · 12 min read</p>
           </div>
         </div>
 

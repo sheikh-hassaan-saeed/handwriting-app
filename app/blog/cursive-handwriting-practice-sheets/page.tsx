@@ -6,6 +6,7 @@ import SiteFooter from "@/components/SiteFooter";
 import Image from "next/image";
 import FaqAccordion from "@/components/FaqAccordion";
 import { SITE_URL } from "@/lib/constants";
+import { AUTHOR_INFO } from "@/lib/seo";
 import { socialMeta } from "@/lib/social-meta";
 
 const PAGE_URL = `${SITE_URL}/blog/cursive-handwriting-practice-sheets`;
@@ -28,7 +29,7 @@ const articleSchema = {
     "Free Cursive Handwriting Practice Sheets: Daily Practice PDF for All Levels",
   description:
     "Download free printable cursive handwriting practice sheets for beginners to advanced.",
-  author: { "@type": "Organization", name: "HandwritingMaker" },
+  author: { "@type": "Person", name: AUTHOR_INFO.name, url: `${SITE_URL}/about`, sameAs: AUTHOR_INFO.sameAs },
   publisher: {
     "@type": "Organization",
     name: "HandwritingMaker",
@@ -242,7 +243,7 @@ export default function CursivePracticeSheetsPost() {
 
         {/* Meta info */}
         <div className="flex items-center gap-4 text-sm text-gray-400 mb-8 pb-8 border-b border-gray-100">
-          <span>By HandwritingMaker</span>
+          <span>By <Link href="/about" className="hover:underline">Sheikh Hassaan Saeed</Link></span>
           <span>·</span>
           <span>14 min read</span>
         </div>

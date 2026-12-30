@@ -211,6 +211,18 @@ export default function FontsPage() {
             name, so if you need a signature that looks identical everywhere, use the PNG download instead.
           </p>
         </section>
+
+        <section className="bg-white rounded-2xl border border-gray-150 p-6 sm:p-8 shadow-sm">
+          <h2 className="text-xl font-bold text-gray-800 mb-3">Fonts for tattoos</h2>
+          <p className="text-sm text-gray-600 leading-relaxed">
+            Several of these scripts are popular for lettering tattoos. The guide to{" "}
+            <Link href="/blog/cursive-tattoo-fonts" className="text-indigo-600 hover:underline font-semibold">cursive fonts for tattoos</Link>{" "}
+            previews a name in eight of them at large and small sizes, and the guide to{" "}
+            <Link href="/blog/handwriting-tattoo" className="text-indigo-600 hover:underline font-semibold">handwriting tattoos</Link>{" "}
+            explains how to use a loved one&apos;s real writing instead. If you want a font made from your own handwriting, see{" "}
+            <Link href="/blog/how-to-convert-handwriting-to-a-font" className="text-indigo-600 hover:underline font-semibold">how to turn your handwriting into a font</Link>.
+          </p>
+        </section>
       </div>
     </PlatformLayout>
   );
