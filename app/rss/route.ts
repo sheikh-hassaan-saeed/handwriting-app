@@ -3,6 +3,12 @@ import { SITE_URL } from "@/lib/constants";
 
 const staticPosts = [
   {
+    slug: "cursive-tattoo-fonts",
+    title: "Cursive Fonts for Tattoos: Preview Your Name in 8 Free Fonts",
+    description: "Type a name and see it in 8 free cursive fonts, large and small. Which scripts stay readable as tattoos, letter sizes artists suggest, and what each font's licence allows.",
+    date: "2026-12-30",
+  },
+  {
     slug: "cursive-handwriting-practice-sheets",
     title: "Free Cursive Handwriting Practice Sheets: Daily Practice PDF for All Levels",
     description: "Download free printable cursive handwriting practice sheets for beginners to advanced. PDF format, all 26 letters, words and sentences included. Print and start today.",

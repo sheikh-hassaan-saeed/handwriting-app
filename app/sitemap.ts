@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog/how-to-make-cursive-handwriting-practice-sheets",
     "/blog/handwriting-without-tears-alternatives-free",
     "/blog/cursive-strokes-for-beginners",
+    "/blog/cursive-tattoo-fonts",
   ];
 
   // 1. Gather all configuration pages from SEO_DATA

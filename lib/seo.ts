@@ -262,6 +262,38 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
   },
 
   // LETTER TRACING
+  // NUMBER TRACING
+  "/number-tracing": {
+    title: "Number Tracing Worksheets 0-20 (Free Printable) | HandwritingMaker",
+    description: "Make free number tracing worksheets for 0 to 20. Pick the numbers, dotted or outline style and paper size, with a counting picture. Printable PDF, no signup.",
+    h1: "Free Number Tracing Worksheets",
+    intro: "Type the numbers your child is learning, or pick 0 to 9, 1 to 10 or 11 to 20, and the sheet repeats them in dotted numbers on handwriting lines. A counting picture at the top matches the first number. Download it as a PDF in A4 or US Letter and print as many copies as you need.",
+    conclusion: "Print one sheet per number while a child is learning its shape, then move to mixed rows of 1 to 10 and 11 to 20 once each number starts in the right place.",
+    lastUpdated: "2026-12-30",
+    author: AUTHOR_INFO,
+    faqs: [
+      { q: "Are these number tracing worksheets free?", a: "Yes. There is no signup and no watermark. The sheet is made in your browser and downloads as a PDF you can print as often as you like." },
+      { q: "Can I make a worksheet for just one number?", a: "Yes. Type a single number, such as 7, and every row repeats it. Turn on the counting picture to show seven dots at the top of the page." },
+      { q: "What numbers should a kindergartener be able to write?", a: "In the US, the Common Core kindergarten standard asks children to write numbers from 0 to 20. Many children start with 1 to 10 and add 11 to 20 later in the year." },
+      { q: "My child writes some numbers backwards. Is that normal?", a: "Usually, yes. Pediatric occupational therapists consider reversals developmentally normal until about the end of second grade. If they are still frequent after age 8, mention it to the teacher or an occupational therapist." },
+    ],
+    relatedTools: [
+      { name: "Letter Tracing Worksheets", href: "/letter-tracing" },
+      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" },
+      { name: "Kindergarten Writing Paper", href: "/notebook-paper/kindergarten" },
+    ],
+    relatedArticles: [
+      { name: "Pencil Grip for Kids: Stages and Fixes", href: "/blog/pencil-grip-for-kids-stages-and-fixes" },
+      { name: "How Letter Tracing Helps Children Learn to Write", href: "/blog/how-letter-tracing-helps" },
+    ],
+    breadcrumbs: [{ name: "Number Tracing", href: "/number-tracing" }],
+    softwareSchema: {
+      name: "Number Tracing Worksheet Generator",
+      description: "Creates printable number tracing worksheets for any numbers from 0 to 20 and beyond.",
+      category: "EducationApplication",
+    },
+  },
+
   "/letter-tracing": {
     title: "Letter Tracing Worksheets: Free Printable Generator | HandwritingMaker",
     description: "Make free printable letter tracing worksheets for preschool and kindergarten. Trace a single letter, the alphabet or a name with dotted letters and stroke arrows. Free PDF.",
@@ -983,7 +1015,8 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     relatedTools: [
       { name: "Kindergarten Worksheets", href: "/tools/handwriting-worksheets-kindergarten" },
       { name: "Grade 2 Worksheets", href: "/tools/handwriting-worksheets-grade-2" },
-      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" }
+      { name: "Name Tracing Worksheets", href: "/tools/name-tracing-generator" },
+      { name: "Printable Handwriting Worksheets", href: "/tools/printable-handwriting-worksheets" }
     ],
     relatedArticles: [],
     howItWorksSteps: [
@@ -1063,9 +1096,12 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Tracing Worksheet Generator", href: "/tools/tracing-worksheet-generator" },
-      { name: "Grade 1 Worksheets", href: "/tools/handwriting-worksheets-grade-1" }
+      { name: "Grade 1 Worksheets", href: "/tools/handwriting-worksheets-grade-1" },
+      { name: "Number Tracing Worksheets", href: "/number-tracing" }
     ],
-    relatedArticles: [],
+    relatedArticles: [
+      { name: "Handwriting Without Tears Alternatives", href: "/blog/handwriting-without-tears-alternatives-free" }
+    ],
     whoItsForHeading: "Who These Worksheets Are For",
     howItWorksSteps: [
       { title: "Type short practice text", desc: "A first name, a letter range like Aa–Dd, or one simple word is plenty. Young writers focus better when a sheet has a single job." },
@@ -1206,6 +1242,26 @@ export interface BlogArticle {
 }
 
 export const BLOG_ARTICLES: Record<string, BlogArticle> = {
+  "handwriting-tattoo": {
+    slug: "handwriting-tattoo",
+    title: "Handwriting Tattoos: How to Turn a Loved One's Handwriting into a Tattoo",
+    description: "How to get a tattoo in someone's handwriting: choosing the writing, scanning and cleaning it with free tools, combining words, safe letter sizes and what to bring to your artist.",
+    h1: "Handwriting Tattoos: How to Turn a Loved One's Handwriting into a Tattoo",
+    category: "handwriting",
+    lastUpdated: "2026-12-30",
+    relatedTool: { name: "Signature Maker", href: "/signature-generator" },
+    contentMarkdown: "A handwriting tattoo copies a real person's writing, from a card, a letter, a recipe or a signature, onto skin. Many people choose one to remember someone, so the aim is to keep the writing recognisably theirs. That depends on three things you control before the appointment: a clean copy of the writing, a size it can survive at, and a stencil you have checked against the original.\n\n## Choosing the writing\n\nLook through everything the person wrote by hand: birthday cards, letters, notes on the fridge, recipe cards, the margins of a book, a signed form. Short, everyday phrases often mean the most, such as how they signed off (\"Love, Mum\"), a nickname, or one line they always wrote.\n\n- **Prefer pen to pencil.** Ink gives a solid, even line. Faint pencil can be used, but the artist has to rebuild more of it, so less of the original survives.\n- **Prefer larger writing.** A word written 1 cm tall on a card copies better than the same word squeezed into a margin.\n- **Keep it short.** One to five words usually works best. Longer passages have to be shrunk to fit, and small writing is what blurs first.\n\n## Capturing a clean copy\n\nNever trace or draw on the original. Work from a copy and keep the card safe.\n\n1. **Scan it if you can.** A flatbed scanner at 600 dpi gives the sharpest copy, and the extra detail helps when small writing is enlarged.\n2. **Or photograph it.** Lay the paper flat by a window in daylight, with no shadow from your phone. Hold the phone directly above, parallel to the paper. The document scanner built into the iPhone Notes app or the Google Drive app on Android will flatten and straighten the page for you.\n3. **Take several shots.** Choose the sharpest one later; a slightly blurred copy loses the fine edges that make writing look like a person's.\n\n## Cleaning it up without losing the person\n\nThe goal is black writing on a plain white background, with every quirk left in. Any free photo editor can do it, such as Photopea (in a web browser) or GIMP.\n\n1. Crop to the words you want, with a little space around them.\n2. Convert the image to black and white.\n3. Raise the contrast, using Levels or Threshold, until the paper turns white and the ink turns solid. Stop before thin strokes start to break up.\n4. Remove stray marks: fold lines, the edge of a printed pattern, a coffee ring. Leave the writing itself alone.\n5. Save it as a PNG at full size, and keep the untouched scan too.\n\nResist the urge to tidy the writing. Wobbles, an uneven baseline and the way one letter leans are what make it recognisable. Over-cleaning turns handwriting into something that looks like a font.\n\n## Building a phrase from different samples\n\nIf the exact words you want never appear together, you can assemble them from several cards or notes. Ask your artist to do this, or prepare a draft yourself:\n\n- Take each word from writing made with a similar pen, so the line thickness matches.\n- Scale the words so their small letters (a, e, o) are the same height.\n- Keep the natural gap between words, about the width of a lowercase \"o\" in that person's writing.\n- Leave the baseline slightly uneven, as real writing is.\n\nTell the artist which words came from which sample. They can then rebuild a damaged letter from other letters in the same hand.\n\n## Size, placement and how fine lines age\n\nTattoo ink spreads very slightly in the skin over the years, so the small gaps inside letters such as a, e and o are the first to close up. One Sydney studio suggests script lettering usually needs letters about 7 to 10 mm tall to stay readable, and notes that a loved one's handwriting needs extra room because it is uneven by nature ([Tattoora](https://www.tattoora.com.au/blogs/how-small-can-tattoo-lettering-be)). Treat those figures as starting points; your artist will set the size for your skin and placement.\n\n- **Flat, stable skin keeps writing sharpest:** inner and outer forearm, upper arm, shoulder blade, calf.\n- **Ribs, collarbone and inner wrist** move or rub more, so lettering there often needs to be a little larger.\n- **Fingers, hands and feet** wear fastest; small writing there tends to blur.\n- **Test the size first.** Print the cleaned PNG at actual size, hold it against the spot and look at it from arm's length. If you have to squint, go bigger or use fewer words.\n\nA signature is usually the hardest to keep readable, because it is written fast and small. Expect it to be enlarged more than other writing.\n\n## Working with your artist\n\nLook for an artist whose portfolio shows healed lettering, not only fresh work, since healed photos show how their lines age. At the consultation, bring:\n\n- the cleaned PNG and the original scan or photo;\n- the original card or note, if you are comfortable bringing it, so they can see the real line;\n- the exact words, checked letter by letter;\n- the placement you have in mind and the size you tested at home.\n\nBefore the needle starts, read the stencil on your skin one letter at a time against the original. It is much easier to change a stencil than a tattoo.\n\n## What it costs\n\nPrice depends on the studio, the size, the placement and how long the work takes. Most studios charge a minimum fee for small pieces, so a short line of handwriting is often priced at that minimum. As one example, a Sydney studio lists small tattoos from A$150 ([Tattoora](https://www.tattoora.com.au/blogs/how-small-can-tattoo-lettering-be)). Ask for a quote at the consultation, and ask whether it includes preparing the handwriting.\n\n## Related guides\n\nIf you would like the same handwriting for cards or printed keepsakes, the guide to [turning handwriting into a font](/blog/how-to-convert-handwriting-to-a-font) shows how to make one from a page of sample letters. To compare typed script styles at tattoo sizes, see [cursive fonts for tattoos](/blog/cursive-tattoo-fonts). For a clean typed signature on a transparent background, the [signature maker](/signature-generator) exports a PNG.",
+    faqs: [
+      { q: "Can you get a tattoo of someone's handwriting?", a: "Yes. A tattoo artist works from a clear scan or photo of the writing, turns it into a stencil and tattoos it as written. The cleaner and larger the original, the more of the person's writing survives." },
+      { q: "How big should a handwriting tattoo be?", a: "Bigger than the original writing usually is. One studio suggests script lettering about 7 to 10 mm tall as a starting point, and more room for uneven handwriting. Your artist will set the final size for your skin and placement." },
+      { q: "Can I use handwriting written in pencil?", a: "Often, yes, but faint pencil gives the artist less to work from, so more of the line has to be rebuilt. If you have the same words in pen anywhere, use that sample." },
+      { q: "Can words from different cards be combined?", a: "Yes. Take each word from writing made with a similar pen, scale them so the small letters match in height, and keep the natural spacing. Tell your artist which word came from which card." },
+    ],
+    relatedArticles: [
+      { name: "How to Convert Your Handwriting into a Font", href: "/blog/how-to-convert-handwriting-to-a-font" },
+      { name: "Cursive Fonts for Tattoos", href: "/blog/cursive-tattoo-fonts" },
+    ],
+  },
   "wide-ruled-vs-college-ruled": {
     slug: "wide-ruled-vs-college-ruled",
     title: "Wide Ruled vs College Ruled Paper: Key Spacing Differences",
@@ -1322,7 +1378,9 @@ The generator has a Download Pages Count setting (1, 2, 3, 5 or 10) that puts id
 
 ### Choosing the spacing
 If you are not sure whether wide or college ruled suits you, read about the [difference between wide ruled and college ruled](/blog/wide-ruled-vs-college-ruled). For paper meant for a child learning to write, [choosing line height by age](/blog/handwriting-line-height-guide-by-age) explains how tall the lines should be. To make the page itself, open the [Notebook Paper Generator](/notebook-paper).
-    `,
+
+The same print settings apply to other ruled templates, such as [dot grid paper](/notebook-paper/dot-grid) for bullet journals and sketching.
+`,
     relatedArticles: [
       { name: "Wide Ruled vs College Ruled Paper: Key Spacing Differences", href: "/blog/wide-ruled-vs-college-ruled" },
       { name: "What Line Height to Use for Handwriting Paper", href: "/blog/handwriting-line-height-guide-by-age" },
@@ -1458,7 +1516,9 @@ Reduce the help gradually. When a child traces a letter smoothly and starts from
 
 ### Making your own sheets
 You can generate tracing sheets for any letters, words or names with the free generators on this site. The [alphabet letter tracing worksheets](/tools/alphabet-tracing-generator) cover A to Z, the [name tracing worksheet generator](/tools/name-tracing-generator) makes a sheet from a child's name, and the [Tracing Worksheet Generator](/tools/tracing-worksheet-generator) works with any custom word or sentence. For the first steps with a name, see [how to teach a child to write their name](/blog/how-to-teach-a-child-to-write-their-name).
-    `,
+
+The same approach works for numbers: the [number tracing worksheets](/number-tracing) generator makes sheets for 0 to 9, 1 to 10 or 11 to 20, with a counting picture at the top.
+`,
     relatedArticles: [
       { name: "How to Teach a Child to Write Their Name", href: "/blog/how-to-teach-a-child-to-write-their-name" },
       { name: "Pencil Grip for Kids: Stages, Problems and Simple Fixes", href: "/blog/pencil-grip-for-kids-stages-and-fixes" },
@@ -1615,7 +1675,9 @@ Do not jump straight from tall lines to narrow ones. Reduce the height in small 
 
 ### Blank paper or a worksheet?
 Blank lined paper is the right tool for free writing, spelling tests and journal pages. If you want specific words or letters printed for tracing or copying, a worksheet tool is better. The pages for [kindergarten](/tools/handwriting-worksheets-kindergarten), [first grade](/tools/handwriting-worksheets-grade-1) and [second grade](/tools/handwriting-worksheets-grade-2) each include a preset line size, and the [Handwriting Worksheet Creator](/tools/handwriting-worksheet-creator) lets you type your own words on any layout.
-    `,
+
+For worksheets already set to these heights, see the [grade 2 handwriting worksheets](/tools/handwriting-worksheets-grade-2) and the kindergarten and grade 1 sets linked from it.
+`,
     faqs: [
       { q: "Why do my printed lines look smaller than I set?", a: "Most likely the printer is scaling the page to fit. In the print dialog, choose Actual size or 100 percent instead of Fit to page, and check that the paper size matches A4 or US Letter." },
       { q: "Should adults use narrow or wide lines?", a: "Narrow lines suit everyday writing, but if you are trying to improve your handwriting, medium or wide lines make it easier to spot uneven letter height and slant. Move to narrower lines once your writing is consistent." },
@@ -1690,7 +1752,9 @@ Children now type a lot, and some schools spend less time on handwriting than th
 
 ### Bottom line
 For most children, learn print first, build solid habits, and add cursive around second or third grade if the school or family wants it. If you are starting cursive as an adult, the same logic applies: get the basic shapes right before you connect letters.
-    `,
+
+If your school uses a commercial program and you want extra practice at home, the guide to [Handwriting Without Tears alternatives](/blog/handwriting-without-tears-alternatives-free) lists free ways to make matching sheets.
+`,
     relatedArticles: [
       { name: "Cursive Strokes for Beginners: The 5 Shapes Behind Every Letter", href: "/blog/cursive-strokes-for-beginners" },
       { name: "Free Cursive Handwriting Practice Sheets", href: "/blog/cursive-handwriting-practice-sheets" },

@@ -51,6 +51,14 @@ export const STATIC_BLOG_POSTS = [
     category: "Handwriting for Kids",
   },
   {
+    slug: "cursive-tattoo-fonts",
+    title: "Cursive Fonts for Tattoos: Preview Your Name in 8 Free Fonts",
+    description:
+      "Type a name and see it in 8 free cursive fonts, large and small. Which scripts stay readable as tattoos, letter sizes artists suggest, and what each font's licence allows.",
+    readTime: "6 min read",
+    category: "Handwriting Fonts",
+  },
+  {
     slug: "cursive-strokes-for-beginners",
     title: "Cursive Strokes for Beginners: The 5 Shapes Behind Every Letter",
     description:

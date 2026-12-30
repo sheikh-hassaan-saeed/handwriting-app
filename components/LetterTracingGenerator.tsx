@@ -32,13 +32,25 @@ const EMOJI_MAP: Record<string, { emoji: string; word: string }> = {
   Z: { emoji: "🦓", word: "Zebra" },
 };
 
+const NUMBER_WORDS = [
+  "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+  "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty",
+];
+
 type TraceLetterStyle = "dotted" | "outline" | "solid";
 type TextCase = "normal" | "uppercase" | "lowercase";
 type TracingFont = "Patrick Hand" | "Dancing Script";
 
-export default function LetterTracingGenerator({ defaultName }: { defaultName?: string }) {
+interface LetterTracingGeneratorProps {
+  defaultName?: string;
+  /** "numbers" shows number presets and a counting picture instead of the letter picture. */
+  mode?: "letters" | "numbers";
+}
+
+export default function LetterTracingGenerator({ defaultName, mode = "letters" }: LetterTracingGeneratorProps) {
+  const isNumbers = mode === "numbers";
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [inputText, setInputText] = useState(defaultName || "Emma");
+  const [inputText, setInputText] = useState(defaultName || (isNumbers ? "1 2 3 4 5" : "Emma"));
   const [fontFamily, setFontFamily] = useState<TracingFont>("Patrick Hand");
   const [letterStyle, setLetterStyle] = useState<TraceLetterStyle>("dotted");
   const [textCase, setTextCase] = useState<TextCase>("normal");
@@ -73,6 +85,61 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
     }
     ctx.restore();
   }, [showArrows]);
+
+  // Picture banner at the top of the sheet: a picture word for letters,
+  // a counting row of dots for numbers. Used by the preview and the PDF.
+  const drawPictureHeader = useCallback((ctx: CanvasRenderingContext2D, w: number, marginLeft: number, marginRight: number) => {
+    const first = inputText.trim() ? inputText.trim()[0].toUpperCase() : "A";
+    ctx.save();
+    ctx.fillStyle = "#f3f4f6";
+    ctx.fillRect(marginLeft, 65, w - marginLeft - marginRight, 120);
+    ctx.strokeStyle = "#e5e7eb";
+    ctx.strokeRect(marginLeft, 65, w - marginLeft - marginRight, 120);
+    ctx.textBaseline = "middle";
+
+    const token = inputText.trim().split(/\s+/)[0] || "";
+    const isCountable = isNumbers && /^\d{1,2}$/.test(token) && parseInt(token, 10) <= 20;
+
+    if (isCountable) {
+      const n = parseInt(token, 10);
+      ctx.fillStyle = "#1f2937";
+      ctx.font = "bold 24px sans-serif";
+      ctx.fillText(`${n} is ${NUMBER_WORDS[n]}`, marginLeft + 24, 92);
+      // Counting dots in rows of ten, like a ten-frame (none for zero)
+      ctx.fillStyle = "#6366f1";
+      for (let i = 0; i < n; i++) {
+        const row = Math.floor(i / 10);
+        const col = i % 10;
+        ctx.beginPath();
+        ctx.arc(marginLeft + 34 + col * 26, 132 + row * 26, 9, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      if (n === 0) {
+        ctx.fillStyle = "#6b7280";
+        ctx.font = "18px sans-serif";
+        ctx.fillText("nothing to count", marginLeft + 24, 135);
+      }
+      ctx.fillStyle = "#d1d5db";
+      ctx.font = `bold 82px '${fontFamily}', cursive`;
+      ctx.fillText(String(n), w - marginRight - (n >= 10 ? 130 : 100), 125);
+    } else if (isNumbers) {
+      // Numbers beyond 20 or other text: a plain heading, no picture
+      ctx.fillStyle = "#1f2937";
+      ctx.font = "bold 24px sans-serif";
+      ctx.fillText("Trace the numbers", marginLeft + 24, 125);
+    } else {
+      const mapping = EMOJI_MAP[first] || { emoji: "✏️", word: "Writing" };
+      ctx.font = "72px sans-serif";
+      ctx.fillText(mapping.emoji, marginLeft + 30, 125);
+      ctx.fillStyle = "#1f2937";
+      ctx.font = "bold 24px sans-serif";
+      ctx.fillText(`${first} is for ${mapping.word}`, marginLeft + 130, 125);
+      ctx.fillStyle = "#d1d5db";
+      ctx.font = `bold 82px '${fontFamily}', cursive`;
+      ctx.fillText(`${first}${first.toLowerCase()}`, w - marginRight - 160, 125);
+    }
+    ctx.restore();
+  }, [inputText, isNumbers, fontFamily]);
 
   const drawTracingWorksheet = useCallback(async () => {
     const canvas = canvasRef.current;
@@ -125,31 +192,7 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
     ctx.stroke();
 
     // 2. Picture Support banner (top center)
-    const firstChar = inputText.trim() ? inputText.trim()[0].toUpperCase() : "A";
-    const mapping = EMOJI_MAP[firstChar] || { emoji: "✏️", word: "Writing" };
-
-    if (pictureSupport) {
-      // Draw outer box for the picture guide
-      ctx.fillStyle = "#f3f4f6";
-      ctx.fillRect(marginLeft, 65, w - marginLeft - marginRight, 120);
-      ctx.strokeStyle = "#e5e7eb";
-      ctx.strokeRect(marginLeft, 65, w - marginLeft - marginRight, 120);
-
-      // Draw large Emoji
-      ctx.font = "72px sans-serif";
-      ctx.textBaseline = "middle";
-      ctx.fillText(mapping.emoji, marginLeft + 30, 125);
-
-      // Label text
-      ctx.fillStyle = "#1f2937";
-      ctx.font = "bold 24px sans-serif";
-      ctx.fillText(`${firstChar} is for ${mapping.word}`, marginLeft + 130, 125);
-
-      // Draw giant letters for tracing template at top right
-      ctx.fillStyle = "#d1d5db";
-      ctx.font = `bold 82px '${fontFamily}', cursive`;
-      ctx.fillText(`${firstChar}${firstChar.toLowerCase()}`, w - marginRight - 160, 125);
-    }
+    if (pictureSupport) drawPictureHeader(ctx, w, marginLeft, marginRight);
 
     // Prepare line text
     let display = inputText || "ABC";
@@ -239,7 +282,7 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
         cx += ctx.measureText(char).width + spacing;
       }
     }
-  }, [inputText, fontFamily, letterStyle, textCase, pictureSupport, firstLetterSolid, lineCount, paperSize, drawStartDots]);
+  }, [inputText, fontFamily, letterStyle, textCase, pictureSupport, firstLetterSolid, lineCount, paperSize, drawStartDots, drawPictureHeader]);
 
   useEffect(() => {
     const id = setTimeout(drawTracingWorksheet, 50);
@@ -264,8 +307,6 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
     tempCtx.fillRect(0, 0, baseSize.w, baseSize.h);
 
     // Call draw logic directly on temporary clean canvas context
-    const firstChar = inputText.trim() ? inputText.trim()[0].toUpperCase() : "A";
-    const mapping = EMOJI_MAP[firstChar] || { emoji: "✏️", word: "Writing" };
     const marginTop = pictureSupport ? 220 : 120;
     const marginBottom = 65;
     const marginLeft = 55;
@@ -292,21 +333,7 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
     tempCtx.lineTo(baseSize.w - marginRight, 42);
     tempCtx.stroke();
 
-    if (pictureSupport) {
-      tempCtx.fillStyle = "#f3f4f6";
-      tempCtx.fillRect(marginLeft, 65, baseSize.w - marginLeft - marginRight, 120);
-      tempCtx.strokeStyle = "#e5e7eb";
-      tempCtx.strokeRect(marginLeft, 65, baseSize.w - marginLeft - marginRight, 120);
-      tempCtx.font = "72px sans-serif";
-      tempCtx.textBaseline = "middle";
-      tempCtx.fillText(mapping.emoji, marginLeft + 30, 125);
-      tempCtx.fillStyle = "#1f2937";
-      tempCtx.font = "bold 24px sans-serif";
-      tempCtx.fillText(`${firstChar} is for ${mapping.word}`, marginLeft + 130, 125);
-      tempCtx.fillStyle = "#d1d5db";
-      tempCtx.font = `bold 82px '${fontFamily}', cursive`;
-      tempCtx.fillText(`${firstChar}${firstChar.toLowerCase()}`, baseSize.w - marginRight - 160, 125);
-    }
+    if (pictureSupport) drawPictureHeader(tempCtx, baseSize.w, marginLeft, marginRight);
 
     let display = inputText || "Emma";
     if (textCase === "uppercase") display = display.toUpperCase();
@@ -396,7 +423,9 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
 
     const imgData = tempCanvas.toDataURL("image/png");
     pdf.addImage(imgData, "PNG", 0, 0, pdf.internal.pageSize.getWidth(), pdf.internal.pageSize.getHeight());
-    pdf.save(`letter-tracing-${inputText.toLowerCase() || "worksheet"}.pdf`);
+    const fileBase = isNumbers ? "number-tracing" : "letter-tracing";
+    const fileSlug = inputText.toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "worksheet";
+    pdf.save(`${fileBase}-${fileSlug}.pdf`);
   };
 
   return (
@@ -407,24 +436,44 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
           {/* Custom text name input */}
           <div>
             <label className="block text-sm font-semibold text-gray-700 mb-1">
-              Child&apos;s Name / Text
+              {isNumbers ? "Numbers to Trace" : <>Child&apos;s Name / Text</>}
             </label>
             <input
               type="text"
               className="w-full p-2.5 border border-gray-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-indigo-400 focus:outline-none"
-              placeholder="e.g. Emma"
-              maxLength={24}
+              placeholder={isNumbers ? "e.g. 1 2 3 4 5" : "e.g. Emma"}
+              maxLength={isNumbers ? 40 : 24}
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
             />
             <p className="text-xs text-gray-400 mt-1">
-              Supports letters, names, and words up to 24 characters.
+              {isNumbers
+                ? "Type the numbers with spaces between them, up to 40 characters."
+                : "Supports letters, names, and words up to 24 characters."}
             </p>
           </div>
 
           {/* Preset shortcuts */}
           <div>
             <label className="block text-xs font-semibold text-gray-500 mb-2">Preset Quick Lists</label>
+            {isNumbers ? (
+              <div className="grid grid-cols-2 gap-1.5">
+                {[
+                  { label: "0 to 9", value: "0 1 2 3 4 5 6 7 8 9" },
+                  { label: "1 to 10", value: "1 2 3 4 5 6 7 8 9 10" },
+                  { label: "11 to 20", value: "11 12 13 14 15 16 17 18 19 20" },
+                  { label: "1 to 5", value: "1 2 3 4 5" },
+                ].map((p) => (
+                  <button
+                    key={p.label}
+                    onClick={() => setInputText(p.value)}
+                    className="py-1 px-2 text-xs border border-gray-200 hover:border-indigo-300 rounded bg-gray-50 text-gray-700"
+                  >
+                    {p.label}
+                  </button>
+                ))}
+              </div>
+            ) : (
             <div className="grid grid-cols-2 gap-1.5">
               <button
                 onClick={() => setInputText("ABC")}
@@ -451,6 +500,7 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
                 Cursive Presets
               </button>
             </div>
+            )}
           </div>
 
           {/* Handwriting Font Style */}
@@ -482,7 +532,7 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
 
           {/* Letter style */}
           <div>
-            <label className="block text-sm font-semibold text-gray-700 mb-2">Tracing Letter Style</label>
+            <label className="block text-sm font-semibold text-gray-700 mb-2">{isNumbers ? "Tracing Style" : "Tracing Letter Style"}</label>
             <div className="grid grid-cols-3 gap-2">
               {(["dotted", "outline", "solid"] as TraceLetterStyle[]).map((s) => (
                 <button
@@ -500,7 +550,8 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
             </div>
           </div>
 
-          {/* Text Casing */}
+          {/* Text Casing (letters only) */}
+          {!isNumbers && (
           <div>
             <label className="block text-sm font-semibold text-gray-700 mb-2">Letter Case</label>
             <div className="grid grid-cols-3 gap-2">
@@ -519,6 +570,7 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
               ))}
             </div>
           </div>
+          )}
 
           {/* Options checkboxes */}
           <div className="border-t border-gray-100 pt-3 flex flex-col gap-2.5">
@@ -532,7 +584,7 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
                 onChange={(e) => setPictureSupport(e.target.checked)}
               />
               <label htmlFor="pictureSupport" className="text-xs font-semibold text-gray-600 cursor-pointer">
-                Show Picture Emoji & Guide (Top)
+                {isNumbers ? "Show Counting Picture (Top)" : "Show Picture Emoji & Guide (Top)"}
               </label>
             </div>
 
@@ -545,7 +597,7 @@ export default function LetterTracingGenerator({ defaultName }: { defaultName?: 
                 onChange={(e) => setFirstLetterSolid(e.target.checked)}
               />
               <label htmlFor="firstLetterSolid" className="text-xs font-semibold text-gray-600 cursor-pointer">
-                First Letter of Row Solid
+                {isNumbers ? "First Number of Row Solid" : "First Letter of Row Solid"}
               </label>
             </div>
 
