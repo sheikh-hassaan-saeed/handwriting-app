@@ -108,13 +108,6 @@ const EXTRA_TOOLS: SiteIndexEntry[] = [
   },
 ];
 
-const NAME_HUB: SiteIndexEntry = {
-  href: "/letter-tracing/name",
-  title: "Name Tracing Worksheets by Name (A to Z)",
-  description: "Ready-made name tracing worksheets for popular names, each with a letter-by-letter writing guide.",
-  section: "Worksheet generators",
-};
-
 const LEGAL_PAGES: SiteIndexEntry[] = [
   { href: "/privacy-policy", title: "Privacy Policy", description: "How HandwritingMaker handles data, cookies and advertising.", section: "Site information" },
   { href: "/terms", title: "Terms of Use", description: "Terms for using HandwritingMaker and its generated files.", section: "Site information" },
@@ -159,7 +152,7 @@ export function getSiteIndex(): SiteIndexEntry[] {
   }));
 
   const seen = new Set<string>();
-  return [...pages, NAME_HUB, ...EXTRA_TOOLS, ...staticPosts, ...articles, ...LEGAL_PAGES].filter((e) => {
+  return [...pages, ...EXTRA_TOOLS, ...staticPosts, ...articles, ...LEGAL_PAGES].filter((e) => {
     if (seen.has(e.href)) return false;
     seen.add(e.href);
     return true;

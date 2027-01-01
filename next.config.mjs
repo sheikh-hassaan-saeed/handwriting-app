@@ -117,6 +117,17 @@ const nextConfig = {
         permanent: true,
       },
       {
+        // Name pages retired before the AdSense application (Jan 2027); kept in git history
+        source: "/letter-tracing/name/:slug*",
+        destination: "/tools/name-tracing-generator",
+        permanent: true,
+      },
+      {
+        source: "/letter-tracing/name",
+        destination: "/tools/name-tracing-generator",
+        permanent: true,
+      },
+      {
         source: "/letter-tracing/custom-name",
         destination: "/tools/name-tracing-generator",
         permanent: true,

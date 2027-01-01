@@ -2,6 +2,7 @@
 
 import React, { useRef, useEffect, useCallback } from "react";
 import { drawPlanner, PlannerType } from "@/lib/plannerRender";
+import { PLANNER_NAMES } from "@/lib/planner-guides";
 import BrandIcon from "@/components/BrandIcon";
 
 interface PlannerWorkspaceProps {
@@ -76,7 +77,7 @@ export default function PlannerWorkspace({ type }: PlannerWorkspaceProps) {
     <div className="flex flex-col md:flex-row gap-6 items-start">
       {/* Sidebar Controls */}
       <aside className="w-full md:w-80 bg-white rounded-2xl shadow border border-gray-100 p-6">
-        <h3 className="font-bold text-gray-800 text-lg mb-4 capitalize">{type} Template</h3>
+        <h3 className="font-bold text-gray-800 text-lg mb-4">{PLANNER_NAMES[type]} Template</h3>
         <p className="text-sm text-gray-500 mb-6 leading-relaxed">
           This template is pre-formatted to fit standard A4 or Letter sizes. Print it directly from your home printer or download the high-resolution files.
         </p>

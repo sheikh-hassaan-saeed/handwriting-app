@@ -47,7 +47,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     author: AUTHOR_INFO,
     faqs: [
       { q: "How do I create a custom handwriting tracing worksheet?", a: "Enter a child's name or word list in the input box, select the 'Trace Letters' mode to render letters in dotted tracing guides, customize your page parameters (such as repetitions and lines), and click 'Download PDF' to save and print your custom tracing sheet." },
-      { q: "Is this handwriting practice creator completely free to use?", a: "Yes. HandwritingMaker is 100% free for teachers, parents, and students. There are no subscriptions, no accounts, and no watermark stamps on downloaded PDFs." },
+      { q: "Is this handwriting practice creator completely free to use?", a: "Yes. HandwritingMaker is free for teachers, parents, and students. There are no subscriptions, no accounts, and no watermark stamps on downloaded PDFs." },
       { q: "What paper formats and sizes are supported?", a: "The generator supports standard International A4 and North American Letter sizes. It exports a print-ready PDF sized to the page, so guidelines line up correctly when printed at 100% scale." },
       { q: "Can I generate cursive handwriting worksheets?", a: "Yes. The creator has an option to switch font styles between primary print block lettering and standard connected cursive script, covering all penmanship learning levels." },
       { q: "How do I create handwriting worksheets online?", a: "Type the names, words, or sentences you want to practice into the text box, choose a layout (single word, two words, sentence repeat, or free writing), pick print or cursive style and guideline type, then click 'Download PDF'. The finished worksheet is ready to print immediately, with no account or software install needed." },
@@ -75,7 +75,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     author: AUTHOR_INFO,
     faqs: [
       { q: "How do I print notebook paper to scale?", a: "Select either A4 or Letter size in the generator to match your printer paper. When printing the downloaded PDF, make sure to set the scale to '100%' or 'Actual Size' in the printer dialog to prevent guidelines from shifting." },
-      { q: "Is there a charge to generate these printable templates?", a: "No, all templates generated on HandwritingMaker are 100% free for educational, personal, and commercial classrooms, with no watermark, branding, or email signups required." },
+      { q: "Is there a charge to generate these printable templates?", a: "No, all templates generated on HandwritingMaker are free for educational, personal, and commercial classrooms, with no watermark, branding, or email signups required." },
       { q: "Can I download printable lined paper as a PDF?", a: "Yes. Set the number of pages and download them as one PDF, with optional page numbers, or save a single page as a PNG image. Both are free." },
       { q: "What line spacing does standard lined paper use?", a: "Wide ruled paper is spaced at about 8.7 mm (11/32 inch) and college ruled at about 7.1 mm (9/32 inch). Both are available as templates here, and the spacing slider lets you print anything in between, wider or narrower." },
       { q: "Can I print lined paper without the red margin line?", a: "Yes. Drag the margin offset slider to 0 and the vertical margin line disappears, leaving only the horizontal lines. You can also change the margin to any colour." },
@@ -830,8 +830,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
     ],
     relatedTools: [
       { name: "Tracing Worksheet Generator", href: "/tools/tracing-worksheet-generator" },
-      { name: "Letter Tracing Worksheets", href: "/letter-tracing" },
-      { name: "Name Tracing Worksheets by Name (A to Z)", href: "/letter-tracing/name" }
+      { name: "Letter Tracing Worksheets", href: "/letter-tracing" }
     ],
     relatedArticles: [
       { name: "How Letter Tracing Worksheets Support Development", href: "/blog/how-letter-tracing-helps" }
@@ -851,7 +850,7 @@ export const SEO_DATA: Record<string, SEOPageConfig> = {
       { title: "Repetition control", desc: "Set how many practice lines appear on the sheet." },
       { title: "Two tracing styles", desc: "Classic Trace Dots or hollow outline letters kids can color." },
       { title: "Print or cursive", desc: "Block lettering for beginners, connected script for older kids." },
-      { title: "Free forever", desc: "No signup, no watermark; download the PDF and reprint as often as you like." },
+      { title: "Free to use", desc: "No signup, no watermark; download the PDF and reprint as often as you like." },
     ],
     whoItsFor: [
       { bold: "Preschool teachers", desc: "Print a personalized sheet for every child in the class. It makes a nice first-day-of-school activity and a keepsake for the fridge at home. One teacher, twenty names, twenty sheets in minutes." },

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import PlatformLayout from "@/components/platform/PlatformLayout";
 import PlannerWorkspace from "@/components/generators/PlannerWorkspace";
 import { SEO_DATA } from "@/lib/seo";
+import { PLANNER_GUIDES } from "@/lib/planner-guides";
 import { socialMeta } from "@/lib/social-meta";
 
 const PATH = "/printables/assignment";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function AssignmentTrackerPage() {
   return (
-    <PlatformLayout path={PATH} config={config}>
+    <PlatformLayout path={PATH} config={config} contentMarkdown={PLANNER_GUIDES.assignment}>
       <PlannerWorkspace type="assignment" />
     </PlatformLayout>
   );
